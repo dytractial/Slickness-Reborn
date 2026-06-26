@@ -1,0 +1,1116 @@
+/* -- GTK 3 List:- -- (no backdrop) */ 
+
+
+/************
+* Audacious *
+*************/
+
+window.background > box.vertical > toolbar.horizontal.primary-toolbar {
+    margin-top: 0px;
+    margin-left: 0px;
+    margin-right: 0px;
+}
+
+window.background > box.vertical > frame > box.vertical {
+    margin-top: 0px;
+    margin-left: 0px;
+    margin-right: 0px;
+}
+
+/*************
+ * Aisleriot *
+ *************/
+ 
+window.background > box.vertical > aisleriot-board {
+background-color: shade(@theme_bg_color,2.5);
+} /* Must be copied/created into ~/.config/gtk-3.0/gtk.css to work. */
+
+/*********
+ * Atril *
+ *********/
+
+.atril-window scrolledwindow.frame {
+margin: 1px; 
+}
+ 
+.atril-window > box.vertical > box.vertical.primary-toolbar {
+background-image: none;
+}
+
+.atril-window > box.vertical > paned.horizontal > box.vertical 
+> box.horizontal {
+margin: 1px 1px 1px 2px; 
+}
+
+.atril-window > box.vertical > box.vertical.primary-toolbar 
+> box.horizontal > toolbar.horizontal {
+margin: 4px 1px 3px 1px; 
+}
+
+.atril-window > box.vertical > box.vertical.primary-toolbar 
+> box.horizontal > toolbar.horizontal button {
+margin: 4px; 
+padding: 0 4px 0 4px;
+}
+
+/*************
+ * Bleachbit *
+ *************/
+
+dialog.background:not(.csd) > box.vertical.dialog-vbox
+> box.horizontal button.combo,
+dialog.background:not(.csd) > box.vertical.dialog-vbox
+> box.horizontal spinbutton.horizontal {
+margin: 6px 0 6px 4px;
+}
+
+dialog.background:not(.csd) > box.vertical.dialog-vbox 
+progressbar.horizontal {
+margin: 8px 0 8px 0;
+}
+
+dialog.background:not(.csd) > box.vertical.dialog-vbox 
+> scrolledwindow > textview.view {
+padding: 5px;
+}
+
+headerbar.titlebar box.vertical label, 
+window.background.csd  headerbar.titlebar box.vertical {
+margin: 0; 
+padding: 0;
+}
+
+window.background.csd  headerbar.titlebar > box.horizontal.right,
+window.background.csd  headerbar.titlebar > button.toggle.popup { 
+margin-top: 12px;
+margin-bottom: 12px;
+}
+
+window.background.csd  headerbar.titlebar 
+> box.horizontal.linked button {
+margin-top: 8px;
+margin-bottom: 8px; 
+}
+
+window.background.csd > headerbar.titlebar > box.horizontal.left 
+> button.toggle.popup.titlebutton.appmenu {
+padding: 4px;
+}
+
+window.background.csd > box.vertical > box.horizontal 
+> box.vertical > progressbar.horizontal {
+margin: 0 5px 0 5px;
+}
+
+/***********
+ * Caja FM *
+ ***********/
+
+.caja-navigation-window > grid.vertical 
+> toolbar.horizontal.primary-toolbar {
+margin-top: 0px;
+}
+
+.caja-navigation-window > grid.vertical > paned.horizontal 
+box.caja-side-pane.vertical {
+margin: 0 -1px 4px 0;
+}
+
+.caja-navigation-window > grid.vertical > paned.horizontal 
+notebook scrolledwindow.frame {
+margin: 0; 
+}
+
+.caja-navigation-window > grid.vertical > paned.horizontal 
+> box.vertical > statusbar {
+margin: 8px 0 4px 0;
+}
+
+.caja-navigation-window > grid.vertical > paned.horizontal 
+widget.caja-pathbar button {
+margin: 0 0px 0 0px;
+}
+
+/***********
+ * Catfish *
+ ***********/
+
+window.background:not(.csd) > box.vertical 
+> paned.horizontal > scrolledwindow.sidebar {
+margin: 5px 0 0 2px;
+}
+
+window.background.csd > box.vertical 
+> paned.horizontal > scrolledwindow.sidebar {
+margin-right: 0;
+}
+
+window.background:not(.csd) > box.vertical > paned.horizontal > 
+box.horizontal > box.vertical > overlay > scrolledwindow {
+margin: 5px 2px 0 0; 
+}
+
+window.background.csd > box.vertical > paned.horizontal > 
+box.horizontal > box.vertical > overlay > scrolledwindow {
+margin-left: 0;
+}
+
+window.background:not(.csd) > box.vertical 
+> toolbar.horizontal > toolitem button {
+margin-top: 5px; 
+margin-bottom: 5px;
+}
+
+window.background:not(.csd) > box.vertical > toolbar.horizontal 
+> toolitem > entry.catfish_search_entry {
+padding: 4px 5px 4px 5px; 
+}
+
+window.background:not(.csd) > box.vertical > toolbar.horizontal 
+> toolitem > button.toggle.popup.image-button {
+margin: 5px 5px 5px 0; 
+border: 1px solid @borders;
+}
+
+window.background:not(.csd) > box.vertical > toolbar.horizontal 
+> toolitem > filechooserbutton.horizontal {
+margin-left: 5px;
+}
+
+window.background:not(.csd) > box.vertical > toolbar.horizontal 
+> toolitem > filechooserbutton.horizontal 
+> combobox > box.horizontal.linked > button.combo {
+margin: 5px 0 5px -1px; 
+} 
+
+window.background.csd > headerbar.titlebar 
+> filechooserbutton.horizontal 
+> combobox > box.horizontal.linked > button.combo {
+margin: 10px 0 10px -1px; 
+} 
+
+/*******************
+ * Evolution Email *
+ ******************/
+
+#searchbar_searchentry,
+#searchbar_searchentry_active {
+margin: 2px 0 2px 0; 
+padding: 4px; 
+} 
+
+EShellView toolbar.horizontal.primary-toolbar {
+margin: 3px 4px 0px 4px;
+}
+
+EShellView box.horizontal.header-box {
+margin: 0px 1px 0 6px; 
+}
+
+window.background.csd > box.titlebar > headerbar.titlebar {
+padding: 0 6px 0 6px; 
+margin: 0;
+}
+
+window.background.csd > box.titlebar > headerbar.titlebar 
+> box.horizontal > box.horizontal.linked {
+padding: 0;
+margin-top: 9px;
+margin-bottom: 9px; 
+}
+
+/**********
+ * Evince *
+ **********/
+ 
+window.background.csd.unified {
+border: 1px solid @borders;
+}
+
+window.background.csd.unified > deck > box.vertical 
+> widget > headerbar.titlebar.windowhandle {
+border: 1px solid @borders;
+border-top-color: shade(@borders,0.85);
+padding: 0 6px 0 6px; 
+margin: 0;
+}
+
+window.background.csd.unified > deck > box.vertical > widget 
+> headerbar.titlebar.windowhandle > button.text-button {
+margin-top: 9px; 
+margin-bottom: 9px;
+}
+
+window.background.csd.unified > deck > box.vertical 
+> widget > headerbar.titlebar.windowhandle > button.toggle,
+window.background.csd.unified > deck > box.vertical 
+> widget > headerbar.titlebar.windowhandle box.vertical 
+> entry.tnum,
+window.background.csd.unified > deck > box.vertical 
+> widget > headerbar.titlebar.windowhandle > toolitem 
+> box.horizontal.linked.tnum.raised > entry {
+margin-top: 10px; 
+margin-bottom: 10px;
+}
+ 
+window.background.csd.unified > deck > box.vertical > 
+box.horizontal.linked.inline-toolbar {
+margin: 0 0 6px 6px;
+}
+
+/*****************
+ * Four In A Row *
+ *****************/
+ 
+.thin-window > headerbar.titlebar {
+padding: 0 6px 0 6px; 
+margin: 0;
+}
+ 
+.thin-window > headerbar.titlebar image.icon.titlebutton {
+margin-left: 0px;
+}
+
+.thin-window > headerbar.titlebar > :last-child button.titlebutton {
+margin-right: 0px;
+}
+
+.thin-window > headerbar.titlebar > button.toggle.popup {
+padding: 4px 5px 5px 5px; 
+}
+
+.thin-window > headerbar.titlebar button.titlebutton.close,
+.thin-window > headerbar.titlebar button.titlebutton.minimize, 
+.thin-window > headerbar.titlebar button.titlebutton.maximize {
+margin-left: 0; 
+}
+
+.thin-window > headerbar.titlebar > button.toggle.popup > stack {
+margin: -1px 0 -1px 0;
+padding: 0;
+}
+
+/*********
+ * Geany *
+ *********/
+
+#GeanyToolbar {
+margin: 0px 0px -5px 0px;
+}
+
+#GeanyToolbar entry { 
+padding: 3px; 
+margin: 4px 4px 4px 4px;
+}
+
+#GeanyMainWindow #entry_tagfilter,
+#GeanyMainWindow #entry_docfilter {
+padding: 2px 5px 2px 5px;
+margin: 3px 4px -2px 4px; 
+}
+
+/*********
+ * Gedit *
+ *********/
+ 
+ .gedit-search-slider entry { 
+border: 1px solid shade(@borders,1.2);
+}
+
+.gedit-search-slider > box > entry > *{ 
+border-width: 1px 0 1px 0; 
+padding: 3px 2px 3px 2px; 
+}
+
+.gedit-search-slider {
+margin-top: 12px;
+margin-right: 10px;
+}
+
+.org-gnome-gedit infobar.horizontal {
+margin: 8px 3px 0 3px;
+}
+
+paned.vertical.gedit-bottom-panel-paned stack {
+margin-top: -2px;
+}
+
+.org-gnome-gedit notebook > header.top {
+margin-bottom: -5px;
+}
+
+paned.vertical.gedit-bottom-panel-paned tab {
+margin: 0;
+}
+
+window.background.csd > paned.horizontal > headerbar {
+padding-top: 0px;
+padding-bottom: 0px;
+}
+
+paned.horizontal > headerbar {
+padding: 0 6px 0 6px; 
+margin: -2px 0 -2px 0;
+}
+
+window:not(.thin-window) > paned.horizontal > headerbar button.toggle.popup,
+window:not(.thin-window) > paned.horizontal > headerbar button.text-button,
+window:not(.thin-window) > paned.horizontal > headerbar button.image-button {
+margin: 10px 1px 10px 1px;
+}
+
+.gedit-side-panel-paned.horizontal > box.vertical > statusbar.horizontal {
+margin-top: 2px; 
+}
+
+/********
+ * GIMP *
+ ********/
+
+GimpSpinScale {
+color: #bcbcbc;
+} /* Above must be copied/created in ~/.config/gtk-3.0/gtk.css to work. */
+
+/******************  
+ * Gnome Calendar *
+ ******************/
+
+event grid { 
+font-weight: bold; 
+font-size: smaller; 
+background-color: #c5c5c5;
+color: @event-calendar-color; 
+} 
+
+.org-gnome-Calendar > overlay grid { 
+padding: 1px 0 1px 0;
+}
+
+headerbar.titlebar > stack.suggestionbutton > entry {
+margin: 6px 0 6px 0;
+}
+
+monthcell button {
+margin: 0 4px 2px 6px;
+}
+
+.year-view > box > button {
+margin: 0 0 2px 5px;
+}
+
+.background.solid-csd > box.vertical.dialog-vbox > scrolledwindow {
+margin-right: 0; 
+}
+
+dialog.background.solid-csd > headerbar {
+border-bottom: 1px solid shade(@borders, 0.5);
+}
+
+window.background.solid-csd.org-gnome-Calendar.unified > deck > box {
+margin-left: 0;
+margin-right: 0;
+}
+
+window.background.solid-csd.org-gnome-Calendar.unified > deck > box > 
+headerbar.titlebar.windowhandle > viewswitcher > box > button.radio.horizontal *{
+margin-top: -3px;
+margin-bottom: -3px;
+}
+
+headerbar.titlebar button.flat.toggle.popup.sources-button:checked > box {
+background: url("darkelements/toolbar-button-hover.png");
+background-size: 100% 100%; 
+margin-bottom: -3px;
+}
+
+headerbar.titlebar button.flat.toggle.popup.sources-button:hover > box {
+background: url("darkelements/toolbar-button-hover.png");
+background-size: 100% 100%;
+} 
+
+headerbar.titlebar button.flat.toggle.popup.sources-button,
+headerbar.titlebar button.flat.toggle.popup.sources-button > box,
+headerbar.titlebar button.flat.toggle.popup.sources-button:backdrop,
+headerbar.titlebar button.flat.toggle.popup.sources-button:backdrop > box,
+headerbar.titlebar button.flat.toggle.popup.sources-button:backdrop:hover,
+headerbar.titlebar button.flat.toggle.popup.sources-button:backdrop:hover > box {
+background-image: none;
+}
+
+headerbar.titlebar button.flat.toggle.popup.sources-button > box {
+padding: 2px 4px 2px 4px; 
+margin: -4px -4px -3px -4px;
+}
+
+.org-gnome-Calendar popover box.vertical { 
+margin: 0 -8px 0 -8px; 
+} 
+
+.org-gnome-Calendar popover modelbutton { 
+margin: 0 4px 0 4px; 
+}
+
+.org-gnome-Calendar popover > box *,
+.org-gnome-Calendar popover > box:backdrop *{ 
+border-color: transparent; 
+}
+
+/****************
+ * Gnome Disks  *
+ ****************/
+
+/* Unable to hide annoying separator through headerbar */
+ 
+window.background.unified.csd > deck > box.vertical 
+> leaflet.unfolded > box.vertical > .titlebar {
+background-image: url("darkelements/headerbar-normal.png"); 
+margin: 0 -1px 0 -1px;
+}
+
+window.background.unified.csd > deck > box.vertical > 
+leaflet.unfolded > box.vertical > headerbar.titlebar.windowhandle {
+padding-left: 6px;
+padding-right: 6px;
+margin: 0;
+}
+
+dialog.background.csd > headerbar.titlebar > button.text-button.default {
+margin-right: 8px; 
+}
+
+dialog.background.csd > headerbar.titlebar > button.text-button {
+margin-left: 8px;
+}
+
+/********************
+ * Gnome System Log *
+ ********************/
+
+revealer > toolbar.primary-toolbar {
+margin: 5px 5px 0 5px;
+}
+
+revealer > toolbar.primary-toolbar toolitem > box {
+margin: 2px 0 2px 0;
+} 
+
+window.background.csd > grid.horizontal > paned.horizontal > scrolledwindow {
+margin-right: 0;
+}
+
+window.background.csd > grid.horizontal > paned.horizontal > scrolledwindow treeview {
+padding-right: 25px;
+}
+
+window.background.csd > grid.horizontal > paned.horizontal > grid.horizontal > scrolledwindow {
+margin-left: 0;
+}
+
+/************************
+ * Gnome System Monitor *
+ ************************/
+
+#gnome-system-monitor deck > box > headerbar.titlebar.windowhandle > 
+viewswitcher > box > button box {
+margin: -8px 6px -8px 6px;
+} 
+
+/************
+ * Guchamap *
+ ************/
+ 
+window.background > grid > paned > notebook.frame scrolledwindow > widget *:selected {
+background-color: @theme_selected_text_bg_color; 
+} 
+
+/************
+ * Guvcview *
+ ************/
+ 
+window.background > box.vertical > notebook.frame scrolledwindow > viewport.frame {
+padding: 12px 15px 12px 10px;
+}
+
+/****************
+ * Libre Office *
+ ****************/
+ 
+window.background:not(.csd) > grid.horizontal > widget > widget > scrolledwindow { 
+margin: 0; 
+}
+
+/************
+ * Mousepad *
+ ************/
+ 
+window.mousepad.background > box.vertical > notebook scrolledwindow.frame {
+margin: 2px 0 -2px 0;
+} 
+
+window.mousepad.background > box.vertical > toolbar.horizontal > toolitem >
+box.horizontal.linked > combobox > box.horizontal.linked > entry.combo {
+margin: 5px 0 5px 5px;
+}
+
+window.mousepad.background > box.vertical > toolbar.horizontal 
+> button.toggle.flat {
+margin: 5px 5px 5px 0;
+}
+window.mousepad.background > box.vertical > toolbar.horizontal 
+> toolitem button.image-button {
+margin: 5px 0 5px 5px;
+}
+
+dialog.background > box.dialog-vbox.vertical > fontchooser.vertical 
+> stack > grid.horizontal > stack > grid.horizontal 
+> scrolledwindow.frame {
+margin: 0;
+}
+
+/***********
+ * Nemo FM *
+ ***********/
+ 
+.nemo-window box.vertical.nemo-window-pane {
+margin: -3px -4px -4px -5px;
+}
+
+.nemo-window box.vertical.sidebar {
+margin: -3px -5px -5px -4px; 
+}
+
+.nemo-window box.horizontal.toolbar {
+margin-bottom: -5px;
+}
+
+.nemo-window box.horizontal.toolbar button {
+padding: 0 6px 0 6px;
+margin: 6px 0 6px 0;
+}
+
+.nemo-window toolbar.horizontal.primary-toolbar box.horizontal 
+> stack > box.horizontal entry {
+margin: 2px 0 2px 0; 
+}
+
+.nemo-window toolbar.horizontal.primary-toolbar box.horizontal 
+> stack > widget.linked.path-bar button {
+margin: 4px 0 4px 0;
+}
+
+/*************
+ * Rhythmbox *
+ ************/
+ 
+paned.horizontal.sidebar-paned > box > paned.vertical > grid.horizontal > scrolledwindow > treeview.view.sidebar *,
+paned.horizontal.sidebar-paned > box > paned.vertical > stack > box.horizontal > grid.horizontal > scrolledwindow > treeview.view.sidebar *{
+border-width: 0;
+}
+
+/*************
+ * Ristretto *
+ ************/
+
+dialog.background:not(.csd) > box.vertical.dialog-vbox 
+> notebook.frame box.vertical > frame {
+margin: 0 4px 6px -2px;
+}
+
+/************
+ * Seahorse *
+ ************/
+
+window.background.csd > headerbar.titlebar headerbar 
+> box.horizontal.left image.icon.titlebutton {
+padding-left: 6px;
+}
+
+window.background.csd > headerbar.titlebar headerbar 
+> box.horizontal.right {
+padding-right: 6px;
+}
+
+window.background.csd > headerbar.titlebar 
+> leaflet.unfolded > headerbar > button.toggle,
+window.background.csd > headerbar.titlebar 
+> leaflet.unfolded > headerbar > button.toggle.popup {
+margin-top: 12px;
+margin-bottom: 12px; 
+}
+
+/************
+ * Shotwell *
+ ************/
+ 
+window.background:not(.csd) > box.vertical > paned.horizontal 
+> box.vertical > revealer > toolbar.horizontal > toolitem > button,
+window.background:not(.csd) > box.vertical > paned.horizontal 
+> box.vertical > revealer > toolbar.horizontal > toolitem > entry.search {
+margin: 4px 3px 4px 0;
+}
+
+window.background:not(.csd) > box.vertical > paned.horizontal 
+> box.vertical > revealer > toolbar.horizontal {
+margin: 5px 2px 0 2px;
+}
+
+window.background:not(.csd) > box.vertical > paned.horizontal 
+> box.vertical > revealer > toolbar.horizontal.bottom-toolbar {
+margin-top: 1px;
+margin-bottom: 1px;
+}
+
+window.background:not(.csd) > box.vertical > paned.horizontal 
+> box.vertical > revealer > toolbar.horizontal.bottom-toolbar
+toolitem > box.horizontal > widget > image {
+margin: 0 6px 0 6px;
+}
+
+window.background:not(.csd) > box.vertical > paned.horizontal 
+> box.vertical > revealer > toolbar.horizontal.bottom-toolbar
+> toolbutton > button {
+margin-top: 3px;
+margin-bottom: 3px; 
+}
+
+window.background:not(.csd) > box.vertical > paned.horizontal 
+> box.vertical > box.horizontal > stack > scrolledwindow {
+margin-left: 2px;
+margin-right: 2px;
+}
+
+window.background:not(.csd) >box.vertical > paned.horizontal 
+> paned.vertical > box.vertical > scrolledwindow {
+margin-left: 2px;
+} 
+
+dialog.background:not(.csd) > box.vertical.dialog-vbox > box.horizontal 
+> stack > box.vertical > box.vertical > scrolledwindow > viewport.frame 
+> box.vertical > label {
+padding: 5px 0 0 5px;  
+}
+
+dialog.background:not(csd) > box.vertical.dialog-vbox 
+> box.horizontal:not(scrolledwindow) {
+margin-bottom: -4px;
+}
+
+dialog.background:not(csd) > box.vertical.dialog-vbox 
+> box.horizontal > stacksidebar.sidebar > scrolledwindow {
+margin: 5px 0 0 2px;
+}
+
+/****************************
+ * Synaptic Package Manager *
+ ****************************/
+
+box.vertical > box.vertical ~ expander > box.horizontal { 
+padding: 1px 0 0 3px;
+border: 1px solid @borders;
+}
+
+box.horizontal.primary-toolbar {
+background: transparent;
+margin: 2px 1px 0 5px;
+}
+
+dialog:not(.csd) > box.vertical.dialog-vbox > box.horizontal > box.vertical
+> frame { 
+border: none;
+margin: 0 -10px 0 -10px;
+} 
+
+dialog:not(.csd) > box.vertical.dialog-vbox > box.horizontal > box.vertical 
+> frame scrolledwindow.frame {
+border: 1px solid @borders;
+} 
+
+window.background > box.vertical > box.horizontal.primary-toolbar 
+> toolbar.horizontal {
+margin-right: 4px;
+} 
+
+dialog:not(.csd) > box.vertical.dialog-vbox > box.vertical > box.horizontal
+> box.vertical > scrolledwindow {
+border: 1px solid @borders;
+} 
+
+dialog:not(.csd) > box.vertical.dialog-vbox > box.vertical > box.horizontal
+> box.vertical > scrolledwindow > viewport.frame {
+border: none;
+} 
+
+window.background:not(.csd) > box.vertical > notebook.frame box.vertical 
+> box.vertical > box.horizontal > box.horizontal > scrolledwindow.frame 
+scrollbar.vertical trough {
+margin-right: -1px;
+} 
+
+window.background:not(.csd) > box.vertical > notebook.frame box.vertical 
+> box.horizontal > box.vertical > scrolledwindow.frame scrollbar.vertical {
+margin-right: 0;
+margin-bottom: 0;
+} 
+
+window.background:not(.csd) > box.vertical > box.vertical > expander 
+> box.vertical > scrolledwindow.frame {
+margin: 5px 6px 6px 3px;
+}
+
+window.background:not(.csd) > box.vertical > widget > box.horizontal
+> scrolledwindow {
+margin-top: 0;
+margin-left: 22px;
+}
+
+dialog.background:not(.csd) > box.dialog-vbox.vertical > box.horizontal 
+> box.vertical > box.vertical > box.horizontal > widget 
+> combobox > box.horizontal.linked > entry.combo {
+margin: 6px -3px 6px 0; /* counters Bleachbit Chaff Dialog */
+}
+
+/********************
+ * Terminal (Gnome) *
+ ********************/
+
+terminal-window notebook stack {
+margin: 3px 0 0 0; 
+border: 1px solid @borders;
+}
+
+terminal-window notebook header.top {
+margin: 2px 1px 0 0; 
+} 
+
+terminal-window > box > notebook scrollbar.vertical trough {
+margin-right: 0;
+border-right: 0;
+}
+
+terminal-window > box > notebook {
+margin: 2px;
+}
+ 
+/*-------------------------------
+ *  VteTerminal TerminalScreen  -
+ * vte-terminal terminal-window -
+ *------------------------------*/
+ 
+/*************
+ * Thunar FM *
+ *************/
+
+window.thunar.background > grid.horizontal > toolbar.horizontal { 
+margin-top: 7px;
+margin-bottom: 2px;
+padding-left: 4px; 
+padding-right: 4px;
+}
+
+window.thunar.background > grid.horizontal > toolbar.horizontal 
+> toolbutton button.flat { 
+margin-top: 4px;
+margin-bottom: 4px;  
+}
+
+window.thunar.background > grid.horizontal > toolbar.horizontal 
+> toolitem > widget > box.horizontal > entry { 
+margin: 4px -1px 4px -1px;
+}
+
+window.background.thunar notebook scrolledwindow scrollbar.vertical {
+margin-right: 1px;
+}
+
+/*************
+ * Xarchiver *
+ *************/
+ 
+window.background > box.vertical > toolbar.horizontal 
+> toolitem > box.horizontal > entry {
+padding: 2px;
+margin: 4px;
+}
+
+window.background > box.vertical 
+> paned.horizontal > scrolledwindow.frame {
+margin: 2px 0 2px 0;
+}
+
+/*************
+ * XFCE Dict *
+ *************/
+
+window.background > box.vertical > scrolledwindow.frame {
+border: 1px solid @borders; 
+}
+
+/*********************
+ * XFCE Task Manager *
+ *********************/
+ 
+dialog.background > box.vertical > box.vertical.dialog-vbox 
+> notebook.frame {
+margin: 2px -2px 2px -2px;
+}
+
+/* +++++++ XFCE Desktop Environment (Core) +++++++ */
+
+/**************
+ * XFCE Misc. *
+ **************/
+
+dialog > box.vertical.dialog-vbox > box.vertical > notebook scrollbar.vertical trough {
+margin-right: 0;
+} /* Xfce weather applet weather report */
+
+dialog.background:not(.csd) > box.vertical > box.vertical.dialog-vbox 
+> box.vertical > notebook.frame frame {
+border-width: 0; 
+margin: -5px -5px -4px -6px;
+} /* Xfce weather applet weather report */
+
+dialog > headerbar.titlebar > box.horizontal.right {
+margin-top: 4px;
+margin-bottom: 4px;
+} /* Various Xfce4 Dialogs */
+
+dialog.background.solid-csd headerbar.titlebar,
+.background.solid-csd > box > headerbar.titlebar {
+border-bottom: 1px solid @borders;
+} /* Xfce4-Settings-Manager. */
+
+window.background > box.vertical > notebook.frame > stack 
+> box.vertical > grid.horizontal {
+border: 1px solid @borders;
+margin: 0 -8px 0 -8px;
+padding: 10px;
+} /* Settings Dialogs:- XFCE Screen Saver */
+
+window.background > box.vertical > notebook.frame > stack > box.vertical > frame {
+border: 1px solid @borders;
+margin: -4px -8px 0 -8px;
+padding: 6px 0 0 6px;
+} /* Settings Dialogs:- Accessibility Dialog */
+
+window.background > box.vertical > notebook.frame > stack > box.vertical > frame { 
+margin-top: 5px;
+}
+
+window.background > box.vertical > notebook.frame > stack > box.vertical > frame 
+> box.vertical, window.background > box.vertical > notebook.frame > stack > box.vertical 
+> frame > box.vertical > box.horizontal { 
+margin-right: 0;
+padding: 0 5px 0 0; 
+}
+
+window.background > box.vertical > notebook.frame > stack > box.vertical 
+> stack > grid.horizontal {
+border: 1px solid @borders;
+padding: 10px 8px 10px 8px;
+margin-left: -8px;
+}
+
+window.background > box.vertical > notebook.frame > stack > box.vertical 
+> frame {
+margin-right: 1px;
+} /*  Settings Dialogs:- Power Dialogs */
+
+
+
+window.background > notebook.frame > stack > box.vertical > 
+scrolledwindow > viewport {
+margin-right: 20px
+} /* Window Manager Tweaks- Compositor */
+
+window.background > notebook.frame > stack > box.vertical > 
+scrolledwindow > viewport contents {
+margin-right: 10px;
+} /* Window Manager Tweaks- Compositor */
+
+ /* Xfce4 Settings Manager - Power Dialog */
+
+window.background > box.vertical > stackswitcher.horizontal {
+border: 1px solid @borders; 
+padding: 20px;
+} /* Settings:- Notifications Dialog */
+
+window.background > box.vertical > stack grid.horizontal { 
+border: 1px solid @borders; 
+margin-top: 10px;
+padding: 15px;
+} /* Settings:- Notifications Dialog */
+
+dialog.background > box.vertical > box.vertical > scrolledwindow { 
+border: 1px solid @borders; 
+margin: 4px 0 0 0;
+} /* Settings:- Panel Dialog */
+
+dialog.background > box.vertical > box.vertical > scrolledwindow >
+contents:backdrop {
+border-color: @borders;
+} /* Settings:- Panel Dialog */
+
+XfdesktopIconView.view {
+opacity: 1;
+color: @theme_fg_color;
+background: transparent;
+}
+
+/************
+ * Xfce OSD *
+ ***********/
+
+#XfceNotifyWindow *:not(progressbar) {
+padding: 0 0 1px 0;
+}
+
+#XfceNotifyWindow {
+border-radius: 0;
+border: 1px solid @borders;
+background-color: @theme_base_color;  
+}
+
+#XfceNotifyWindow button {
+padding: 3px 0 3px 0; 
+}
+
+#XfceNotifyWindow button:hover {
+color: @theme_selected_fg_color; 
+}
+
+#XfceNotifyWindow progressbar progress {
+min-height: 8px;
+background-color: @theme_base_color;
+background-image: url("darkelements/progressbar-horiz.png");
+background-size: 100% 100%;
+}
+
+#XfceNotifyWindow progressbar trough {
+min-height: 8px;
+border: 1px solid @borders;
+background-color: @theme_bg_color;
+}
+
+/**************
+ * Xfce Panel *
+ *************/
+
+.xfce4-panel.panel {
+background-image: url("darkelements/panel.png");
+background-size: 100% 100%;
+}
+
+.xfce4-panel.panel button:not(:checked) {
+background-image: url("darkelements/panel.png");
+background-size: 100% 100%;
+}
+
+.xfce4-panel.panel button:hover {
+background-image: url("darkelements/button-hover.png");
+background-size: 100% 100%;
+}
+
+.xfce4-panel.panel menuitem {
+padding-left: 4px;
+padding-right: 8px;
+}
+
+.xfce4-panel.panel menuitem label {
+color: @theme_fg_color;
+}
+
+.xfce4-panel.panel menuitem:hover label {
+color: @theme_selected_fg_color;
+}
+
+.xfce4-panel.panel progressbar.vertical trough {
+min-width: 4px; 
+border: 1px solid @theme_bg_color; 
+background-image: none;
+}
+
+.xfce4-panel.panel progressbar.vertical progress {
+min-width: 4px;
+}
+
+#pulseaudio-button image { 
+-gtk-icon-transform: scale(0.9); 
+}
+
+#pulseaudio-button menu *{ 
+padding-left: 2px;
+margin: 1px 0 1px 1px; 
+-gtk-icon-transform: scale(1.1);
+} 
+
+#pulseaudio-button scale *{
+padding: 0;
+margin: 2px 2px -2px 0;	 
+background-color: transparent;  
+}
+
+#pulseaudio-button scale.horizontal trough {
+background-size: 110% 110%;
+}
+
+#pulseaudio-button scale.horizontal slider {
+margin-top: 0;
+}
+
+#pulseaudio-button scale.horizontal slider:hover {
+background-image: url("darkelements/scale/slider-horiz.png");
+}
+
+#pulseaudio-button scale.horizontal slider:active {
+background-image: url("darkelements/scale/slider-horiz-hover.png");
+}
+
+#xfce4-notification-plugin *{
+-gtk-icon-transform: scale(0.9);
+}
+
+#xfce4-power-manager-plugin *{
+-gtk-icon-transform: scale(0.9); 
+} 
+
+#whiskermenu-window border {
+padding: 5px;
+border: 1px solid shade(@borders,1.3);
+}
+
+#whiskermenu-window button:not(:checked) {
+color: @theme_fg_color;
+background-image: none;
+}
+
+#whiskermenu-window button:checked {
+color: @theme_selected_fg_color;
+}
+
+#whiskermenu-window entry {
+margin: 2px 0 2px 0;
+}
+
+#whiskermenu-window > frame > stack > box > box > label {
+font-size: 95%;
+margin-left: -5px; 
+margin-bottom: 4px;
+}
+
+#whiskermenu-window > frame > stack > box > stack > box > scrolledwindow {
+margin: 0 1px 0 0;
+} 
+
+.xfsm-logout-dialog {
+border: 1px solid @borders;
+}
+
+.xfsm-logout-dialog button {
+border: 1px solid shade(@borders,0.8);
+margin: 4px;
+}
+
+/***************
+* dconf Editor *
+***************/

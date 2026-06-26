@@ -1,0 +1,1900 @@
+/* Plasma Themes (no backdrop). 
+ Originally based on Dark Cold by Original Seed */
+
+/* default */
+
+* { 
+padding: 0;
+-GtkArrow-arrow-scaling: 0.6;
+-GtkScrolledWindowscrollbar-spacing: 1;
+-GtkTextView-error-underline-color: @error_color;
+-GtkHTML-link-color: @link_color;
+-GtkIMHtml-hyperlink-color: @link_color;
+caret-color: currentColor;
+-gtk-secondary-caret-color: shade(@currentcolor,0.8); 
+-GtkToolButton-icon-spacing: 6;
+-GtkToolItemGroup-expander-size: 11;
+-treeview-expander-size: 11;
+-GtkWindow-resize-grip-height: 12;
+-GtkWindow-resize-grip-width: 12;
+background-clip: padding-box;
+text-shadow: none;
+box-shadow: none;
+-gtk-icon-shadow: none;
+outline-style: none;
+outline-offset: 0;
+outline-width: 0;
+border-radius: 0;
+}
+
+/***************
+ * Base States *
+ ***************/
+
+.background {
+margin: 0;
+background-color: @theme_bg_color;
+color: @theme_fg_color;
+}
+
+*:hover {
+-gtk-icon-effect: none;
+}
+
+*:disabled {
+-gtk-icon-effect: dim;
+}
+
+.gtkstyle-fallback {
+color: @theme_fg_color;
+background-color: @theme_bg_color;
+}
+
+.gtkstyle-fallback:hover {
+color: @theme_selected_fg_color;
+}
+
+.gtkstyle-fallback:active {
+color: @theme_selected_fg_color;
+}
+
+.gtkstyle-fallback:selected {
+background-color: @theme_selected_text_bg_color;
+color: @theme_selected_fg_color;
+}
+
+.gtkstyle-fallback:disabled {
+color: @theme_disabled_fg_color;
+}
+
+GtkImage,
+GtkImage:disabled,
+GtkLabel,
+GtkLabel:disabled,
+GtkBox:disabled,
+GtkGrid,
+GtkGrid:disabled {
+background-color: transparent;
+border: none;
+}
+
+/*********
+* GtkBox *
+*********/
+
+GtkBox {
+background-image: url("darkelements/entry.png");
+background-size: 100% 100%;
+}
+
+/**************
+ * Action Bar *
+ **************/
+
+actionbar {
+margin: 15px 5px 10px 5px;
+padding: 4px 3px 3px 3px;
+border: 1px solid @borders;
+opacity: 0.9;
+background-image: url("darkelements/entry.png");
+background-size: 100% 100%;
+}
+
+actionbar button.text-button, 
+actionbar button.image-button {
+padding: 4px;
+}
+
+actionbar .title {
+font-weight: bold;
+padding: 0 12px;
+}
+
+actionbar .subtitle {
+font-size: smaller;
+padding: 0 12px;
+}
+
+/*********************
+ * App Notifications *
+ *********************/
+
+.app-notification {
+border-style: solid;
+border-color: @borders;
+border-width: 0 1px 1px 1px;
+padding: 8px;
+background-color: @theme_base_color;
+background-image: none;
+color: @theme_fg_color;
+}
+
+/*************
+ * Assistant *
+ *************/
+
+GtkAssistantsidebar .highlight {
+font-weight: normal;
+}
+
+/**********
+ * Button *
+ **********/
+
+button,
+button.combo,
+button.default,
+button.flat {
+padding: 4px;
+border-width: 0;
+background-image: url("darkelements/button-normal.png");
+background-size: 100% 100%; 
+color: @theme_fg_color;
+}
+
+button:active,
+button:checked,
+button:checked:hover:focus,
+button:checked:hover,
+button.combo:hover:not(:backdrop),
+button.default:active,
+button.default:checked,
+button.default:hover:not(:backdrop),
+button.default:checked:hover,
+button.flat:active,
+button.flat:checked,
+button.flat:hover:not(:backdrop),
+button.flat:checked:hover,
+button:hover:focus,
+button:hover:not(:backdrop) {
+background-image: url("darkelements/button-hover.png");
+background-size: 100% 100%; 
+color: @theme_selected_fg_color; 
+}
+
+button:checked:disabled,
+button.combo:disabled,
+button.default:checked:disabled,
+button.default:disabled,
+button:disabled,
+button.flat:disabled {
+background-image: url("darkelements/button-disabled.png");
+background-size: 100% 100%;
+color: @theme_disabled_fg_color;  
+}
+
+/***********
+* Calendar *
+************/
+
+calendar {
+padding: 0;
+}
+
+calendar:indeterminate,
+calendar.view:indeterminate {
+color: mix(@theme_fg_color, @theme_bg_color,0.4);
+}
+
+calendar,
+calendar.view {
+border: 1px solid @borders;
+background-color: @theme_bg_color;
+background-image: none;
+}
+
+calendar:disabled,
+calendar.view:disabled {
+border: 1px solid #333333;
+background-color: @theme_bg_color;
+background-image: none;
+color: @theme_disabled_fg_color;
+}
+
+calendar.header {
+border: 1px solid @borders;
+background-image: url("darkelements/calendar-bar.png");
+background-size: 100% 100%;
+}
+
+calendar.header:disabled {
+border: 1px solid #333333;
+background-image: url("darkelements/calendar-bar-disabled.png");
+background-size: 100% 100%;
+}
+
+calendar.button,
+GtkCalendarbutton {
+border-width: 0;
+background-color: transparent;
+}
+
+calendar:selected,
+calendar.view:selected,
+GtkCalendar:selected {
+background-color: @theme_selected_text_bg_color;
+}
+
+calendar:selected:disabled,
+calendar.view:selected:disabled,
+GtkCalendar:selected:disabled {
+background-color: #202020;
+}
+
+.highlight,
+GtkCalendar.highlight {
+border-width: 0;
+background-color: transparent;
+color: @theme_fg_color;
+}
+
+/*******************
+ *  Check & Radio  *
+ *******************/
+
+radio,
+check {
+margin-top: 2px;
+margin-right: 3px;
+margin-left: 0;
+background-color: transparent;
+}
+
+popover radio,
+popover check {
+margin-top: 2px;
+margin-right: 0;
+margin-left: 3px;
+background-color: transparent;
+}
+
+  /** Check Boxes **/
+
+check,
+.menuitem check {
+-gtk-icon-source: url("assets/checkbox-unchecked-dark.png");
+}
+
+check:checked,
+.menuitem check:checked {
+-gtk-icon-source: url("assets/checkbox-checked-dark.png");
+}
+    
+check:hover:not(:backdrop),
+.menuitem check:hover:not(:backdrop) {
+-gtk-icon-source: url("assets/checkbox-unchecked-hover-dark.png");
+}
+
+check:active,
+check:checked:hover:not(:backdrop),
+.menuitem check:active,
+.menuitem check:checked:hover:not(:backdrop) {
+-gtk-icon-source: url("assets/checkbox-checked-hover-dark.png");
+}
+
+check:disabled,
+.menuitem check:disabled {
+-gtk-icon-source: url("assets/checkbox-unchecked-insensitive-dark.png");
+}
+
+check:checked:disabled,
+.menuitem check:checked:disabled {
+-gtk-icon-source: url("assets/checkbox-checked-insensitive-dark.png");
+}
+
+check:indeterminate,
+.menuitem check:indeterminate {
+-gtk-icon-source: url("assets/checkbox-mixed-dark.png");
+}
+
+check:indeterminate:hover:not(:backdrop),
+.menuitem check:indeterminate:hover:not(:backdrop) {
+-gtk-icon-source: url("assets/checkbox-mixed-hover-dark.png");
+}
+
+   /** Radio Buttons **/
+
+radio,
+.menuitem radio {
+-gtk-icon-source: url("assets/radio-unchecked-dark.png");
+}
+
+radio:checked,
+.menuitem radio:checked {
+-gtk-icon-source: url("assets/radio-checked-dark.png");
+}
+    
+radio:hover:not(:backdrop),
+.menuitem radio:hover:not(:backdrop) {
+-gtk-icon-source: url("assets/radio-unchecked-hover-dark.png");
+}
+
+radio:active,
+radio:checked:hover:not(:backdrop),
+.menuitem radio:checked:hover:not(:backdrop) {
+-gtk-icon-source: url("assets/radio-checked-hover-dark.png");
+}
+
+radio:disabled,
+.menuitem radio:disabled {
+-gtk-icon-source: url("assets/radio-unchecked-insensitive-dark.png");
+}
+
+radio:checked:disabled,
+.menuitem radio:checked:disabled {
+-gtk-icon-source: url("assets/radio-checked-insensitive-dark.png");
+}
+
+radio:indeterminate,
+.menuitem radio:indeterminate {
+-gtk-icon-source: url("assets/radio-mixed-dark.png");
+}
+
+radio:indeterminate:hover:not(:backdrop),
+.menuitem radio:indeterminate:hover:not(:backdrop) {
+-gtk-icon-source: url("assets/radio-mixed-hover-dark.png");
+}
+
+/*************
+ * Choosers *
+ *************/
+
+filechooser paned placessidebar.frame.sidebar {
+margin: 8px 4px 0 4px;
+border: 1px solid @borders;
+}
+
+
+filechooser stack.view scrolledwindow {
+margin: 8px 4px 0 4px;
+border: 1px solid @borders;
+}
+
+filechooser revealer .view {
+margin-top: 2px;
+}
+
+/*****************
+ * Color Chooser *
+ *****************/
+
+colorswatch,
+colorswatch:selected {
+border: 1px solid @borders;
+background-color: transparent;
+background-clip: border-box;
+}
+
+colorswatch:hover,
+colorswatch:selected:hover {
+border-color: @borders;
+}
+
+GtkColorChooserWidget #add-color-button {
+background-clip: padding-box;
+border-color: @borders;
+background-color: shade(@theme_bg_color,0.95);
+color: @theme_fg_color;
+}
+
+GtkColorChooserWidget #add-color-button:hover {
+border-color: @borders;
+background-color: shade(@theme_bg_color,0.90);
+color: @theme_fg_color;
+}
+
+.color-active-badge,
+.color-active-badge:selected {
+border: 1px solid @borders;
+background-color: transparent;
+}
+
+GtkColorEditor colorswatch.color:hover,
+GtkColorEditor colorswatch.color-light:hover {
+background-image: none;
+border-color: @borders;
+}
+
+GtkColorButtonbutton {
+padding: 2px;
+}
+
+/************
+ * Combobox *
+ ************/
+
+combobox {
+padding-left: 1px;
+margin: 0; 
+border-width: 0;
+}
+ 
+combobox button.combo,
+combobox button.combo:hover { 
+padding: 0 0 2px 0;
+}
+
+combobox button.combo > box > cellview,
+combobox button.combo:hover > box > cellview {
+padding-left: 1px;
+}
+
+headerbar > combobox > button.combo.titlebutton,
+.titlebar > combobox > button.combo.titlebutton {
+padding-top: 3px;
+padding-bottom: 3px;
+}
+
+combobox:disabled,
+combobox arrow:disabled {
+color: @theme_disabled_fg_color; 
+}
+
+combobox arrow {
+-gtk-icon-source: -gtk-icontheme("pan-down-symbolic");
+-gtk-icon-transform: scale(0.6); 
+color: @theme_fg_color;
+min-height: 28px;
+min-width: 28px;
+}
+
+/**************************
+ * CSD Window Decorations *
+ **************************/
+
+decoration {
+border: 1px solid @borders;
+border-top-color: shade(@borders,0.85);
+margin: 0;
+padding: 0; 
+}
+
+.default-decoration.titlebar:not(headerbar), 
+headerbar.default-decoration {
+min-height: 24px; 
+}
+
+/***********
+ * Dialogs *
+ ***********/
+
+.prompt,
+GtkMessageDialog {
+-GtkDialog-content-area-border: 1;
+-GtkDialog-action-area-border: 1;
+-GtkDialog-button-spacing: 6;
+margin: 0;
+padding: 0;
+border: 1px solid @borders;
+}
+
+dialog frame {
+margin: 0;
+border: 1px solid @borders;
+}
+
+dialog frame > * {
+margin: 4px 4px 4px 5px;
+}
+
+messagedialog.background.solid-csd > box.horizontal.titlebar {
+background-image: url("darkelements/dialog-bar.png");
+background-size: 100% 100%; 
+border-top: 1px solid @borders;
+border-bottom: 5px solid transparent;
+margin: 0 0 -6px 0; 
+}
+
+/****************
+ * Drawing Area *
+ ****************/
+
+GtkDrawingArea {
+background-color: transparent;
+}
+
+GtkDrawingArea:disabled {
+background-color: @theme_base_color;
+}
+
+/*********
+ * Entry *
+ *********/
+
+entry.error {
+color: @error_fg_color;
+}
+
+entry selection,
+entry selection:focus {
+color: @theme_selected_text_color;
+}
+
+entry,
+entry.error,
+treeview entry {
+background-image: url("darkelements/entry.png");
+background-size: 100% 100%;
+border-image: url("darkelements/entry-border.png") 1 1 1 1 / 1px 1px 1px 1px stretch; 
+color: @theme_fg_color;
+padding: 4px;
+}
+
+entry:focus {
+border-image: url("darkelements/entry-border-focus.png") 1 1 1 1 / 1px 1px 1px 1px stretch; 
+}
+
+entry:disabled,
+treeview entry:disabled {
+background-image: url("darkelements/entry.png");
+background-size: 100% 100%;
+color: @theme_disabled_fg_color;
+border-image: url("darkelements/entry-border-disabled.png") 1 1 1 1 / 1px 1px 1px 1px stretch; 
+}
+
+searchbar entry {
+border: 1px solid shade(@borders,1.1);
+}
+
+/************
+ * Expander *
+ ************/
+
+expander {
+color: @theme_fg_color;
+}
+
+expander:hover {
+color: @theme_selected_fg_color;
+}
+
+expander:active {
+color: @theme_selected_fg_color;
+}
+
+expander arrow {
+min-width: 16px;
+min-height: 16px;
+-gtk-icon-source: -gtk-icontheme("pan-end-symbolic"); 
+}
+
+expander arrow:dir(rtl) {
+-gtk-icon-source: -gtk-icontheme("pan-end-symbolic-rtl");
+}
+
+expander arrow:hover {
+color: @theme_selected_fg_color;
+}
+
+expander arrow:checked {
+-gtk-icon-source: -gtk-icontheme("pan-down-symbolic");
+}
+
+/*********
+ * Frame *
+*********/
+
+frame > border {
+border-image: url("darkelements/entry-border.png") 1 1 1 1 / 1px 1px 1px 1px stretch;  
+background-image: url("darkelements/entry.png"); 
+background-size: 100% 100%;
+} /* Ridge and groove workaround */
+
+/*************
+ * GTK Scale *
+ ************/
+
+scale.horizontal progressbar,trough {
+background-color: @theme_bg_color;
+border: 1px solid @borders; 
+}
+
+scale.horizontal trough {
+border: none;
+padding: 0 12px 0 12px;
+background-image: url("darkelements/scale/trough-horizontal.png");
+background-size: 100% 100%;
+background-repeat: no-repeat;
+background-color: transparent; 
+}
+
+scale.vertical trough {
+border: none;
+padding: 12px 0 12px 0;
+background-image: url("darkelements/scale/trough-vertical.png");
+background-size: 100% 100%;
+background-repeat: no-repeat;
+background-color: transparent;
+}
+
+scale.horizontal slider {
+background-image: url("darkelements/scale/slider-horiz.png");
+background-size: 100% 100%;
+min-width: 17px;
+min-height: 17px;
+background-repeat: no-repeat;
+background-position: left;
+}
+
+scale.horizontal slider:hover:not(:backdrop) {
+background-image: url("darkelements/scale/slider-horiz-hover.png");
+background-size: 100% 100%;
+min-width: 17px;
+min-height: 17px;
+background-repeat: no-repeat;
+background-position: left; 
+}
+
+scale.horizontal slider:disabled {
+background-image: url("darkelements/scale/slider-horiz-disabled.png");
+background-size: 100% 100%;
+min-width: 17px;
+min-height: 17px;
+background-repeat: no-repeat;
+background-position: center center; 
+}
+
+scale.vertical progressbar,trough {
+background-color: @theme_bg_color;
+border: 1px solid @borders; 
+}
+
+scale.vertical slider {
+background-image: url("darkelements/scale/slider-vert.png");
+background-size: 100% 100%;
+background-color: transparent;
+min-width: 17px;
+min-height: 17px;
+background-repeat: no-repeat;
+background-position: center center; 
+}
+
+scale.vertical slider:hover:not(:backdrop) {
+background-image: url("darkelements/scale/slider-vert-hover.png");
+background-size: 100% 100%;
+background-color: transparent;
+min-width: 17px;
+min-height: 17px;
+background-repeat: no-repeat;
+background-position: center center; 
+}
+
+scale.vertical slider:disabled {
+background-image: url("darkelements/scale/slider-vert-disabled.png");
+background-size: 100% 100%;
+background-color: transparent;
+min-width: 17px;
+min-height: 17px;
+background-repeat: no-repeat;
+background-position: center center;
+}
+  
+scale indicator {
+min-width: 1px;
+min-height: 5px;
+}
+
+/**************
+ * Header Bar *
+ * Title Bar  *
+ **************/
+ 
+headerbar {
+background-image: url("darkelements/headerbar-normal.png");
+background-size: 100% 100%; 
+margin-top: 0;
+margin-bottom: 0;
+}
+
+dialog.background.csd > headerbar.titlebar,
+window:not(.thin-window) > headerbar.titlebar {
+padding-left: 6px;
+padding-right: 6px;
+}
+
+window.background.csd > headerbar.titlebar 
+button.minimize.titlebutton {
+margin-left: 0;
+}
+
+window:not(.thin-window) > headerbar.titlebar button.text-button,
+window:not(.thin-window) > headerbar.titlebar button.toggle.popup,
+window:not(.thin-window) > headerbar.titlebar button.image-button {
+padding: 4px;
+margin-top: 12px;
+margin-bottom: 12px;
+}
+
+headerbar button.titlebutton.close, .titlebar button.titlebutton.close,
+headerbar button.titlebutton.minimize, .titlebar button.titlebutton.minimize,
+headerbar button.titlebutton.maximize, .titlebar button.titlebutton.maximize {
+background-position: center;
+background-repeat: no-repeat;
+background-image: -gtk-scaled(url("darkelements/wm-button-normal.png"));
+color: @theme_fg_color;
+}
+
+headerbar button.titlebutton.close:active, .titlebar button.titlebutton.close:active,
+headerbar button.titlebutton.close:hover:not(:backdrop), .titlebar button.titlebutton.close:hover:not(:backdrop),
+headerbar button.titlebutton.minimize:active, .titlebar button.titlebutton.minimize:active,
+headerbar button.titlebutton.minimize:hover:not(:backdrop), .titlebar button.titlebutton.minimize:hover:not(:backdrop),
+headerbar button.titlebutton.maximize:active, .titlebar button.titlebutton.maximize:active,
+headerbar button.titlebutton.maximize:hover:not(:backdrop), .titlebar button.titlebutton.maximize:hover:not(:backdrop) {
+background-position: center;
+background-repeat: no-repeat;
+background-image: -gtk-scaled(url("darkelements/wm-button-hover.png"));
+color: shade(@theme_fg_color,1.1);
+}
+
+headerbar switch { 
+margin-top: 8px; 
+margin-bottom: 8px;
+}
+
+.titlebar {
+background-image: url("darkelements/headerbar-normal.png");
+background-size: 100% 100%; 
+border-bottom: 0px; 
+}
+
+.titlebar .title,
+headerbar .title {
+font-weight: bold;
+padding-left: 12px;
+padding-right: 12px; 
+}
+
+.titlebar .subtitle,
+headerbar .subtitle {
+font-size: smaller;
+padding-left: 12px;
+padding-right: 12px; 
+}
+
+/************
+ * Info Bar *
+ ************/
+
+.info,
+.question,
+.warning:not(spinbutton),
+.error:not(entry):not(spinbutton),
+infobar.horizontal:not(entry):not(spinbutton) {
+margin: 4px;
+border: 1px solid shade(@borders,1.2);
+border-top-color: shade(@borders,1.21);
+background-image: url("darkelements/infobar.png");
+background-size: 100% 100%; 
+color: @info_fg_color;
+}
+
+infobar.horizontal:not(entry):not(spinbutton) box > box > label {
+color: @info_fg_color;
+}
+
+.info button,
+.question button,
+.warning:not(spinbutton) button,
+.error:not(spinbutton) button,
+infobar.horizontal button {
+background-image: url("darkelements/button-normal.png");
+background-size: 100% 100%;
+min-width: 16px;
+min-height: 22px;
+margin: 3px;
+padding: 1px 2px 3px 2px;
+color: @theme_fg_color;
+}
+
+.info button:hover,
+.info button:active,
+.info button:checked,
+.question button:hover,
+.question button:active,
+.question button:checked,
+.warning:not(spinbutton) button:hover,
+.warning:not(spinbutton) button:active,
+.warning:not(spinbutton) button:checked,
+.error:not(spinbutton) button:hover,
+.error:not(spinbutton) button:active,
+.error:not(spinbutton) button:checked,
+infobar.horizontal button:hover,
+infobar.horizontal button:active,
+infobar.horizontal button:checked {
+background-image: url("darkelements/button-hover.png");
+background-size: 100% 100%;
+color: @theme_selected_fg_color;
+}
+
+.info scrolledwindow, .warning scrolledwindow,
+.question scrolledwindow, .error scrolledwindow,
+infobar.horizontal scrolledwindow {
+margin: -5px 0 -5px 0;
+}
+
+.info scrollbar, .error scrollbar,
+.warning scrollbar, .question scrollbar,
+infobar.horizontal scrollbar {
+-GtkScrollbar-has-backward-stepper: false;
+-GtkScrollbar-has-forward-stepper: false;
+}
+ 
+.info scrollbar.vertical slider, .question scrollbar.vertical slider,
+.warning scrollbar.vertical slider, .error scrollbar.vertical slider,
+infobar.horizontal scrollbar.vertical slider,
+.info scrollbar.vertical trough, .question scrollbar.vertical trough,
+.warning scrollbar.vertical trough, .error scrollbar.vertical trough,
+infobar.horizontal scrollbar.vertical trough,
+.info scrollbar.vertical button, .question scrollbar.vertical button,
+.warning scrollbar.vertical button, .error scrollbar.vertical button,
+infobar.horizontal scrollbar.vertical button {
+margin: 0;
+padding: 0;
+border: none;
+background-image: none; 
+background: transparent;
+}
+
+/*********
+ * Label *
+ *********/
+
+label selection {
+color: @theme_selected_fg_color;
+}
+
+label:disabled {
+color: @theme_disabled_fg_color;
+}
+
+label.separator {
+color: shade(@theme_fg_color, 0.6);
+}
+
+/*************
+ * Level Bar *
+ *************/
+
+levelbar trough {
+border: 1px solid @borders;
+padding: 1px;
+background-color: @theme_bg_color;
+background-image: none; 
+}
+
+levelbar.horizontal.discrete block {
+margin: 0 1px; 
+}
+
+levelbar.vertical.discrete block {
+margin: 1px 0; 
+}
+
+levelbar block:not(.empty) {
+border: 1px solid @levelbar_color; 
+}
+
+/*********
+ * Links *
+ *********/
+
+*:link,
+button.link {
+color: @link_color;
+}
+
+*:visited {
+color: @link_visited_color;
+}
+
+button.link:hover:not(:backdrop),
+button.link:checked {
+color: @theme_selected_fg_color;
+}
+
+/**************
+ * List Boxes *
+ **************/
+
+list {
+background-color: @theme_bg_color;
+border: 0 solid @borders;
+}
+
+list row {
+border: none;
+padding: 3px;
+background-color: @theme_bg_color;
+}
+
+list row:hover {
+}
+
+list row:selected {
+color: shade(@theme_selected_fg_color,0.95);
+background-image: url("darkelements/selected-bar.png");
+background-size: 100% 100%;
+}
+
+/********
+ * Menu *
+ ********/
+
+menubar,
+.menubar {
+padding: 0 0 0px 0;
+border-style: none;
+background-color: @theme_bg_color;
+background-image: url("darkelements/menubar.png");
+background-size: 100% 100%;
+-GtkWidget-window-dragging: true; 
+}
+
+menubar > menuitem,
+.menubar > menuitem {
+padding: 2px 3px 2px 3px; 
+margin: 0 3px 0 3px;
+}
+
+menubar > menuitem:hover,
+.menubar > menuitem:hover {
+background-image: url("darkelements/button-hover.png");
+background-size:  100% 100%;
+color: @theme_selected_fg_color; 
+}
+
+menu,
+.menu,
+.csd menu {
+padding: 1px;
+background-color: @theme_bg_color;
+border: 1px solid shade(@borders,1.3);
+}
+
+menu menuitem,
+.menu menuitem {
+padding: 1px 2px 2px 2px;
+}
+
+menu menuitem:hover,
+.menu menuitem:hover {
+background-image: url("darkelements/button-hover.png");
+background-size:  100% 100%;
+color: @theme_selected_fg_color;
+}
+
+menu menuitem:disabled,
+.menu menuitem:disabled {
+color: @theme_disabled_fg_color;
+}
+
+.menuitembutton:active,
+.menuitembutton:checked,
+.menuitembutton:checked:hover,
+.menuitembutton:hover,
+.menuitembutton:selected,
+.menuitem.button.flat:hover,
+.menuitem.button.flat:active {
+border-color: @borders;
+background-image: url("darkelements/button-hover.png");
+background-size:  100% 100%;
+color: @theme_selected_fg_color;
+}
+
+menu menuitem arrow,
+.menu menuitem arrow {
+-gtk-icon-source: -gtk-icontheme("pan-end-symbolic"); 
+padding-left: 5px;
+padding-right: 5px; 
+}
+
+menu menuitem arrow:dir(rtl),
+.menu menuitem arrow:dir(rtl) {
+-gtk-icon-source: -gtk-icontheme("pan-end-symbolic-rtl");
+padding-left: 5px;
+padding-right: 5px;  
+}
+
+menu arrow,
+.menu arrow {
+border-style: none;
+background-color: transparent;
+}
+
+menu arrow:hover,
+.menu arrow:hover {
+border-style: none;
+background-color: transparent;
+}
+
+menu arrow.top,
+.menu arrow.top {
+border-bottom: 1px @borders; 
+}
+
+menu arrow.bottom,
+.menu arrow.bottom {
+border-top: 1px solid @borders; 
+}
+
+menuitem accelerator {
+color: alpha(currentColor,0.55); 
+}
+
+menuitem check,
+menuitem radio {
+min-height: 14px;
+min-width: 14px; 
+padding-left: 2px;
+padding-right: 2px;
+}
+
+/*****************
+ * Miscellaneous *
+ *****************/
+
+floating-bar {
+border: 1px solid @borders;
+background-image: url("darkelements/headerbar-normal.png");
+background-size: 100% 100%;
+}
+
+floating-bar.top {
+border-top-width: 0;   
+}
+
+floating-bar.right {
+border-right-width: 0;    
+}
+
+floating-bar.bottom {
+border-bottom-width: 0;    
+}
+
+floating-bar.left {
+border-left-width: 0;    
+}
+
+floating-bar button {
+border-style: none;
+background-color: transparent;
+background-image: none;
+}
+
+flowboxchild {
+border: 1px solid @theme_bg_color;
+}
+
+flowboxchild:selected {
+border: 1px solid #505050;
+background-color: #242424;
+}
+
+.content-view rubberband,
+.content-view.view.rubberband,
+view.rubberband,
+view rubberband,
+flowbox rubberband,
+flowbox, rubberband,
+.rubberband {
+border: 1px solid @borders;
+background-color: alpha(@theme_bg_color,0.5); 
+}
+
+.dnd {
+border: 1px solid @borders;
+}
+
+.grip {
+background-color: transparent;
+}
+
+.arrow {
+color: currentColor;
+}
+
+/************
+ * Notebook *
+ ************/
+
+notebook scrolledwindow {
+margin: 0px 4px 4px 4px; 
+/* border: none; */
+}
+
+notebook.frame {
+margin: 2px; 
+padding: 0;
+border: 1px solid @borders;
+}
+
+window > box > .frame {
+border: none;
+}
+
+notebook frame:not(.gedit-search-slider) {
+padding: 0; 
+}
+
+notebook > stack {
+margin: 0 1px 0 1px;
+}
+
+notebook > header > tabs > tab { 
+color: @theme_fg_color;
+background-color: @theme_bg_color; 
+}
+
+notebook > header > tabs > tab:hover:not(:checked) {
+color: @theme_fg_color;
+background-color: @theme_bg_color; 
+}
+
+notebook > header > tabs > tab:checked {
+color: @theme_selected_fg_color;
+background-color: @theme_bg_color; 
+}
+
+notebook > header > tabs > tab button.flat, notebook > header > tabs > tab button.sidebar-button {
+padding: 0 2px 0 2px;
+}
+
+/*** Notebooks Top  ****/
+
+notebook > header.top {
+border-style: solid;
+border-color: @borders;
+border-bottom-width: 1px; 
+margin: 6px 5px 0 5px; 
+} 
+
+notebook.frame > header.top { 
+margin-bottom: 0; 
+}
+
+notebook > header.top > tabs > tab {
+background-image: url("darkelements/tab-top.png");
+background-size: 100% 100%;
+border-style: solid;
+border-color: @borders_solid;
+border-bottom-width: 0px;
+border-left-width: 1px;
+border-right-width: 1px;
+border-top-width: 1px;
+padding: 2px;
+min-width: 18px;
+min-height: 22px; 
+}
+
+notebook > header.top > tabs > tab:checked {
+background-image: url("darkelements/tab-top-active.png");
+background-size: 100% 100%;
+border-style: solid;
+border-bottom-width: 0px;
+border-left-width: 1px;
+border-right-width: 1px;
+border-top-width: 1px;
+border-image: linear-gradient(to bottom, alpha(@tab_color,0.9), alpha(@tab_color,0.05)) 1;
+}
+
+notebook > header.top > tabs > tab:checked:disabled {
+background-image: url("darkelements/tab-top-active-disabled.png");
+background-size: 100% 100%;
+border-style: solid;
+border-color: @borders;
+}
+
+notebook > header.top > tabs > tab + tab {
+margin-left: -1px;
+} 
+
+/*** Notebooks Bottom ****/
+
+notebook > header.bottom {
+border-top-width: 1px; 
+border-style: solid;
+border-color: @borders; 
+margin: 5px; 
+} 
+
+notebook > header.bottom > tabs > tab {
+background-image: url("darkelements/tab-bottom.png");
+background-size: 100% 100%;
+border-style: solid;
+border-color: @borders_solid;
+border-bottom-width: 1px;
+border-left-width: 1px;
+border-right-width: 1px;
+border-top-width: 0px; 
+padding: 2px;
+min-width: 18px;
+min-height: 22px;
+}
+
+notebook > header.bottom > tabs > tab:checked {
+background-image: url("darkelements/tab-bottom-active.png");
+background-size: 100% 100%;
+border-style: solid;
+border-bottom-width: 1px;
+border-left-width: 1px;
+border-right-width: 1px;
+border-top-width: 0px;
+border-image: linear-gradient(to top, alpha(@tab_color,0.9), alpha(@tab_color,0.05)) 1;
+}
+
+notebook > header.bottom > tabs > tab:checked:disabled {
+background-image: url("darkelements/tab-bottom-active-disabled.png");
+background-size: 100% 100%;
+border-style: solid;
+border-color: @borders;
+}
+
+notebook > header.bottom > tabs > tab + tab {
+margin-left: -1px;
+}
+
+/*** Notebooks Left ****/
+
+notebook.frame > header.left {
+border-right-width: 1px; 
+border-style: solid;
+border-color: @borders;
+}
+
+notebook > header.left {
+margin-top: 8px; 
+margin-bottom: 8px;
+}
+
+notebook > header.left > tabs > tab {
+background-image: url("darkelements/tab-left.png");
+background-size: 100% 100%;
+border-style: solid;
+border-color: @borders_solid;
+border-bottom-width: 1px;
+border-left-width: 1px;
+border-right-width: 0px;
+border-top-width: 1px;
+padding:  2px;
+min-width: 14px;
+min-height: 12px;
+}
+
+notebook > header.left > tabs > tab:checked {
+background-image: url("darkelements/tab-left-active.png");
+background-size: 100% 100%;
+border-style: solid;
+border-bottom-width: 1px;
+border-left-width: 1px;
+border-right-width: 0px;
+border-top-width: 1px;
+border-image: linear-gradient(to right, alpha(@tab_color,0.9), alpha(@tab_color,0.05)) 1;
+}
+
+notebook > header.left > tabs > tab:checked:disabled {
+background-image: url("darkelements/tab-left-active-disabled.png");
+background-size: 100% 100%;
+border-style: solid;
+border-color: @borders;
+}
+
+notebook > header.left > tabs > tab + tab {
+margin-top: -1px; 
+}
+
+/*** Notebooks Right ****/
+
+notebook.frame > header.right {
+border-left-width: 1px; 
+border-style: solid;
+border-color: @borders;
+}
+
+notebook > header.right {
+margin-top: 8px; 
+margin-bottom: 8px; 
+}
+
+notebook > header.right > tabs > tab {
+background-image: url("darkelements/tab-right.png");
+background-size: 100% 100%;
+border-style: solid;
+border-color: @borders_solid;
+border-bottom-width: 1px;
+border-left-width: 0px;
+border-right-width: 1px;
+border-top-width: 1px;
+padding: 2px;
+min-width: 14px;
+min-height: 12px;
+}
+
+notebook > header.right > tabs > tab:checked {
+background-image: url("darkelements/tab-right-active.png");
+background-size: 100% 100%;
+border-style: solid;
+border-bottom-width: 1px;
+border-left-width: 0px;
+border-right-width: 1px;
+border-top-width: 1px;
+border-image: linear-gradient(to left, alpha(@tab_color,0.9), alpha(@tab_color,0.05)) 1;
+}
+
+notebook > header.right > tabs > tab:checked:disabled {
+background-image: url("darkelements/tab-right-active-disabled.png");
+background-size: 100% 100%;
+border-style: solid;
+border-color: @borders;
+}
+
+notebook > header.right > tabs > tab + tab {
+margin-top: -1px; 
+}
+
+/*** Notebooks Arrows ****/
+ 
+notebook > header.top > tabs > arrow.up, notebook > header.bottom > tabs > arrow.up {
+-gtk-icon-source: -gtk-icontheme("pan-end-symbolic"); 
+}
+
+notebook > header.top > tabs > arrow.up:last-child, notebook > header.bottom > tabs > arrow.up:last-child {
+margin-left: 2px; 
+}
+
+ notebook > header.top > tabs > arrow.down, notebook > header.bottom > tabs > arrow.down {
+-gtk-icon-source: -gtk-icontheme("pan-start-symbolic"); 
+}
+
+notebook > header.top > tabs > arrow.down:first-child, notebook > header.bottom > tabs > arrow.down:first-child {
+margin-right: 2px; 
+}
+
+notebook > header.left > tabs > arrow.up, notebook > header.right > tabs > arrow.up {
+-gtk-icon-source: -gtk-icontheme("pan-down-symbolic"); 
+}
+
+notebook > header.left > tabs > arrow.up:last-child, notebook > header.right > tabs > arrow.up:last-child {
+margin-top: 2px; 
+}
+
+notebook > header.left > tabs > arrow.down, notebook > header.right > tabs > arrow.down {
+-gtk-icon-source: -gtk-icontheme("pan-up-symbolic"); 
+}
+
+notebook > header.left > tabs > arrow.down:first-child, notebook > header.right > tabs > arrow.down:first-child {
+margin-bottom: 2px; 
+}
+
+notebook > header > tabs > arrow {
+color: @theme_fg_color; 
+}
+
+notebook > header > tabs > arrow:hover {
+color: @theme_selected_fg_color; 
+}
+
+notebook > header > tabs > arrow:active {
+color: @theme_selected_fg_color; 
+}
+
+notebook > header > tabs > arrow:disabled {
+color: @theme_disabled_fg_color; 
+}
+
+/*********
+ * Paned *
+ *********/
+
+box > box > box > paned.horizontal:not(.titlebar) {
+margin: 3px;
+border: 1px solid @borders;
+}
+
+/************
+ * Popovers *
+ ************/
+
+popover,
+popover.background,
+.csd popover.background {
+border: 1px solid shade(@borders,1.3);    
+background-color: @theme_bg_color;
+}
+
+popover.menu > stack {
+margin: -8px; 
+padding: 0;
+}
+
+modelbutton {
+padding: 1px 5px 2px 5px;
+margin: 0;
+}
+
+modelbutton:active,
+modelbutton.flat:hover:not(:backdrop),
+list row.activatable.has-open-popup,
+row.activatable:hover:not(:backdrop) {
+color: @theme_selected_fg_color;
+background-image: url("darkelements/button-hover.png");
+background-size:  100% 100%;
+}
+
+/****************
+ * Progress Bar *
+ ***************/
+
+progressbar,
+treeview.view.progressbar {
+font-size: smaller;
+color: @theme_selected_fg_color; 
+}
+
+treeview.view.progressbar,
+progressbar.horizontal progress {
+background-image: url("darkelements/progressbar-horiz.png");
+background-size: 100% 100%; 
+border-radius: 4px;
+min-height: 14px;
+}
+
+progressbar.vertical progress {
+background-image: url("darkelements/progressbar-vert.png");
+background-size: 100% 100%; 
+border-radius: 10px;
+min-width: 14px;
+}
+
+progressbar.horizontal trough,
+treeview.view.trough {
+background-image: url("darkelements/trough-progressbar-horiz.png");
+background-size: 100% 100%;
+min-height: 22px;
+}
+
+progressbar.vertical trough {
+background-image: url("darkelements/trough-progressbar-vert.png");
+background-size: 100% 100%;
+min-width: 22px;
+}
+
+treeview.view.trough,
+progressbar.vertical trough,
+progressbar.horizontal trough {
+background-color: @theme_bg_color;
+border: none;
+border-radius: 2px;
+}
+
+/**************
+ * Scroll Bar *
+ *************/
+
+scrollbar { 
+-GtkScrollbar-has-backward-stepper: true;
+-GtkScrollbar-has-forward-stepper: true;  
+}
+
+  /* Horizontal Items  */
+  /*   ** Below **    */
+
+scrollbar.horizontal trough {
+min-width: 6px;
+margin: 0 0 -2px 0;
+border: 1px solid @borders;
+background-color: @theme_bg_color;
+}
+
+scrollbar.horizontal slider,
+scrollbar.horizontal .slider {  
+min-width: 100px;
+border-width: 6px 2px 6px 2px;
+border-style: solid;
+border-image: url("darkelements/scrollbars/slider-horiz.png") 6 2 6 2 / 6px 2px 6px 2px stretch ;    
+}
+
+scrollbar.horizontal slider:hover:not(:backdrop),
+scrollbar.horizontal .slider:hover:not(:backdrop) {  
+border-style: solid;
+border-width: 6px 2px 6px 2px; 
+border-image: url("darkelements/scrollbars/slider-horiz-active.png") 6 2 6 2 / 6px 2px 6px 2px stretch ;   
+}
+
+scrollbar.horizontal button,
+scrollbar.horizontal .button {
+min-width: 8px;
+min-height: 5px;
+border: none;
+}
+
+scrollbar.horizontal button.up,
+scrollbar.horizontal .button.up {	
+margin-left: 13px;
+-gtk-icon-source: -gtk-scaled(url("darkelements/scale/arrow-left.svg"));
+}
+
+scrollbar.horizontal button.up:hover,
+scrollbar.horizontal .button.up:hover {	
+-gtk-icon-source: -gtk-scaled(url("darkelements/scale/arrow-left.svg"));    
+}
+
+scrollbar.horizontal button.down,
+scrollbar.horizontal .button.down {
+margin-right: 13px;
+-gtk-icon-source: -gtk-scaled(url("darkelements/scale/arrow-right.svg"));    
+}
+ 
+scrollbar.horizontal button.down:hover,
+scrollbar.horizontal .button.down:hover {	
+-gtk-icon-source: -gtk-scaled(url("darkelements/scale/arrow-right.svg"));    
+}
+
+  /* Vertical Items  */
+  /* **  Below  **  */
+
+scrollbar.vertical trough {
+min-width: 6px;
+margin: 0 -2px 0 0;
+border: 1px solid @borders;
+background-image: url("darkelements/trough-scrollbar-vert.png");
+background-size: 100% 100%;
+}
+
+scrollbar.vertical slider,
+scrollbar.vertical .slider { 
+min-height: 100px;
+border-style: solid;
+border-image: url("darkelements/scrollbars/slider-vert.png") 2 6 2 6 / 2px 6px 2px 6px stretch;
+border-width: 2px 6px 2px 6px;    
+}
+
+scrollbar.vertical slider:hover:not(:backdrop),
+scrollbar.vertical .slider:hover:not(:backdrop) {  
+border-style: solid;
+border-image: url("darkelements/scrollbars/slider-vert-active.png") 2 6 2 6 / 2px 6px 2px 6px stretch;
+border-width: 2px 6px 2px 6px;     
+}
+
+scrollbar.vertical button,
+scrollbar.vertical .button {
+min-width: 5px;
+min-height: 8px;
+border: none; 
+}
+
+scrollbar.vertical button.up,
+scrollbar.vertical .button.up {	
+-gtk-icon-source: -gtk-scaled(url("darkelements/scale/arrow-up.svg"));
+margin-top: 13px;
+}	
+
+scrollbar.vertical button.up:hover,
+scrollbar.vertical .button.up:hover {
+-gtk-icon-source: -gtk-scaled(url("darkelements/scale/arrow-up.svg"));
+}	
+
+scrollbar.vertical button.down,
+scrollbar.vertical .button.down {    
+margin-bottom: 13px;
+-gtk-icon-source: -gtk-scaled(url("darkelements/scale/arrow-down.svg"));
+}
+
+scrollbar.vertical button.down:hover,
+scrollbar.vertical .button.down:hover {
+-gtk-icon-source: -gtk-scaled(url("darkelements/scale/arrow-down.svg"));
+}
+
+/*******************
+ * Scrolled Window *
+ *******************/
+
+scrolledwindow {
+margin: 5px; 
+border: 1px solid @borders;
+}
+
+/***************
+ * Search Bars *
+ ***************/
+
+searchbar {
+background-image: url("darkelements/infobar.png");
+background-size: 100% 100%;
+}
+
+/*************
+ * Separator *
+ *************/
+
+.separator {
+min-width: 1px;
+min-height: 1px;
+color: @theme_bg_color;
+}
+
+/***************
+ * Spin Button *
+ **************/
+
+spinbutton button { 
+background-image: url("darkelements/spinbutton-normal.png");
+background-size: 100% 100%;
+color: @theme_fg_color; 
+}
+
+spinbutton button:disabled { 
+background-image: url("darkelements/spinbutton-disabled.png");
+background-size: 100% 100%;
+color: @theme_disabled_fg_color; 
+}
+
+/***********
+ * Spinner *
+ ***********/
+
+@keyframes spin {
+to {
+-gtk-icon-transform: rotate(1turn); } 
+}
+
+spinner {
+background-image: none;
+opacity: 0;
+-gtk-icon-source: -gtk-icontheme("process-working-symbolic");
+}
+
+spinner:checked {
+opacity: 1;
+animation: spin 1s linear infinite; 
+}
+
+spinner:checked:disabled, label:disabled selection:checked {
+opacity: 0.5;
+}
+
+/**************
+ * Status Bar *
+ *************/
+
+statusbar {
+border: 1px solid @borders; 
+background-color: @theme_bg_color; 
+margin: 6px;
+}
+
+statusbar button,
+statusbar button.default,
+statusbar button.flat {
+background-image: none;
+background-size: 100% 100%; 
+}
+
+/**********
+ * Switch *
+ **********/
+
+switch,
+switch:hover {  
+font-weight: bold;
+font-size: x-small;
+margin: 0;
+padding: 0;
+border: none;
+background-image: none;
+background-color: @theme_bg_color;
+color: @theme_fg_color;
+}
+
+headerbar switch,
+headerbar switch:hover {  
+border-image: url("darkelements/entry-border.png") 1 1 1 1 / 1px 1px 1px 1px stretch;
+background-image: none;
+background-color: @theme_bg_color;
+color: @theme_fg_color;
+}
+
+switch:disabled,
+switch:disabled:hover {
+border: none;
+background-image: url("darkelements/button-disabled.png");
+background-size: 100% 100%;
+}
+
+headerbar switch:disabled,
+headerbar switch:disabled:hover {
+/* border-image: url("darkelements/entry-border-disabled.png") 1 1 1 1 / 1px 1px 1px 1px stretch;  */
+background-image: url("darkelements/button-disabled.png");
+background-size: 100% 100%;
+}
+
+switch slider,
+switch slider:hover {
+border: none;
+padding: 0;
+margin: 0 -2px 0 -2px;
+background-image: url("darkelements/switch-unchecked.png");
+background-size: 100% 100%;
+border-radius: 10px;
+}
+
+switch slider:checked,
+switch slider:checked:hover {
+border: none;
+background-image: url("darkelements/switch-checked.png");
+background-size: 100% 100%;
+border-radius: 10px;
+}
+
+switch slider:disabled,
+switch slider:disabled:hover,
+switch slider:disabled:checked {
+border: none;
+background-image: url("darkelements/switch-disabled.png");
+background-size: 100% 100%;
+border-radius: 10px;
+}
+
+/************
+ * Tool Bar *
+ ************/
+
+toolbar:not(.inline-toolbar) { 
+background-image: url("darkelements/toolbar.png");
+background-size: 100% 100%; 
+border: none;
+margin-top: 0px;
+}
+
+.primary-toolbar:not(toolbar) {
+background-image: url("darkelements/toolbar.png");
+background-size: 100% 100%;
+margin-top: 0px;
+}
+
+toolbar button,
+toolbar button.default,
+toolbar button.flat {
+background: transparent;
+background-size: 100% 100%; 
+color: @theme_fg_color;
+border-width: 0;
+}
+
+toolbar button:active,
+toolbar button:checked,
+toolbar button:checked:hover,
+toolbar button:checked:hover:focus,
+toolbar button.default:active,
+toolbar button.default:checked,
+toolbar button.default:checked:hover,
+toolbar button.default:hover:not(:backdrop),
+toolbar button.flat:active,
+toolbar button.flat:checked,
+toolbar button.flat:checked:hover,
+toolbar button.flat:hover:not(:backdrop),
+toolbar button:hover:not(:backdrop),
+toolbar button:hover:focus {
+background-image: url("darkelements/button-hover.png");
+background-size: 100% 100%;
+color: @theme_selected_fg_color; 
+}
+
+toolbar button:checked:disabled,
+toolbar button.default:disabled,
+toolbar button.default:checked:disabled,
+toolbar button:disabled,
+toolbar button.flat:disabled {
+background: transparent;
+color: @theme_disabled_fg_color;   
+}
+
+/************
+ * Tool Tip *
+ ***********/
+
+tooltip,
+tooltip.background {
+border: 1px solid shade(@borders,1.3);
+background-color: @theme_base_color;
+color: @theme_tooltip_fg_color;
+}
+
+tooltip:backdrop,
+tooltip.background:backdrop {
+opacity: 0;
+}
+
+/*************
+ * Tree View *
+ ************/
+
+treeview.dnd {
+border-image: url("darkelements/entry-border.png") 1 1 1 1 / 1px 1px 1px 1px stretch; 
+}
+
+treeview {
+border-color: @theme_bg_color;
+background-color: @theme_bg_color;
+}
+
+treeview button,
+treeview button:disabled {
+background-image: url("darkelements/entry.png");
+background-size: 100% 100%; 
+color: @theme_fg_color;
+border-bottom: 1px solid @borders;
+}
+
+treeview button:active,
+treeview button:active:focus,
+treeview button:checked,
+treeview button:checked:focus, 
+treeview button:checked:hover,
+treeview button:checked:hover:focus,
+treeview button:focus,
+treeview button:hover:focus,
+treeview button:hover:not(:backdrop) {
+background-image: url("darkelements/column-header-hover.png");
+background-size: 100% 100%; 
+color: @theme_selected_fg_color; 
+border-bottom: 1px solid @borders;
+}
+
+/********
+ * View *
+ ********/
+
+.view:selected {
+background-image: url("darkelements/selected-bar.png");
+background-size: 100% 100%;
+}
+
+.view:selected:disabled {
+color: @theme_backdrop_selected_fg_color;
+background-image: url("darkelements/selected-bar-backdrop.png");
+background-size: 100% 100%;
+}
+
+.view text,
+textview text,
+iconview text {
+color: @theme_fg_color;
+}
+
+selection,
+selection:focus {
+}
+
+text selection,
+text selection:focus {
+color: @theme_selected_text_color;
+}
+
+text:selected,
+textview text selection, 
+textview text selection:focus {
+color: shade(@theme_selected_fg_color,1.3);
+background-color: @theme_selected_text_bg_color;
+}
+
+/*      **** End of File ****      */

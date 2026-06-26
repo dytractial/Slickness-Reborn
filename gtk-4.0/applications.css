@@ -1,0 +1,675 @@
+/* -- GTK 4 List:- -- (no backdrop) */ 
+
+/****************
+ * Easy Effects *
+ ****************/
+
+preferencesgroup list.boxed-list row.activatable switch {
+margin-right: 1px;
+}
+
+window.background.csd viewswitcher:not(.narrow) button {
+padding: 0;
+margin: 0; 
+}
+
+window.background.csd viewswitcher.narrow button {
+padding: 2px 0 2px 0;
+margin-top: 0px; 
+margin-bottom: 2px;
+}
+
+window.background.csd stack box.horizontal > menubutton.popup 
+> button.arrow-button.text-button {
+margin: 0 5px 4px 2px;
+}
+
+window.background.csd > dialog-host > widget > widget 
+> box.vertical > headerbar > windowhandle > box > widget 
+> box.end button.image-button.toggle,
+window.background.csd > dialog-host > widget >widget 
+> box.vertical > headerbar > windowhandle > box > widget 
+> box.end > windowcontrols.end button {
+margin-top: 10px; 
+margin-bottom: 10px;
+}
+
+window.background.csd > dialog-host > widget > widget box.vertical 
+> box.toolbar > box.horizontal button.toggle:only-child {
+margin: -1px 5px 4px 0;
+}
+
+toast widget {
+background-color: @theme_bg_color;
+border: 1px solid shade(@borders,1.4);
+color: @info_fg_color;
+padding: 2px;
+}
+
+/******************
+ * Gnome Calendar *
+ ******************/
+ 
+/*** !! SEE EXTRA CSS FILE ALSO:  ~/.config/gtk-4.0/gtk.css !! ***/
+ 
+window.background.csd > dialog-host toastoverlay 
+> widget > overlay > overlay-split-view.drop-target 
+> widget.sidebar-pane datechooser {
+border: 1px solid @borders;
+margin: 5px 5px 0 5px;
+}
+
+window.background.csd > dialog-host toastoverlay 
+> widget > overlay > overlay-split-view.drop-target 
+> widget.sidebar-pane widget scrolledwindow list.calendar-list.small {
+border: 0; 
+}
+
+window.background.csd > dialog-host toastoverlay 
+> widget > overlay > overlay-split-view.drop-target 
+> widget.sidebar-pane datechooser 
+> grid.vertical > grid.horizontal button.circular {
+margin: 0;
+}
+
+window.background.csd > dialog-host toastoverlay 
+> widget > overlay > overlay-split-view.drop-target 
+> widget.sidebar-pane  datechooser > grid.vertical 
+> grid.horizontal button.circular:selected {
+background-image: url("darkelements/button-hover.png");
+background-size: 100% 100%; 
+}
+
+window.background.csd > dialog-host toastoverlay 
+> widget > overlay > overlay-split-view.drop-target 
+> widget.sidebar-pane  datechooser > grid.vertical 
+> grid.horizontal button.circular label {
+margin-top: 4px; 
+}
+
+window.background.csd > dialog-host toastoverlay 
+> widget > overlay > overlay-split-view.drop-target 
+> widget.sidebar-pane datechooser > grid.vertical 
+> navigator.horizontal {
+color: @theme_bg_color;
+}
+
+window.background.csd > dialog-host toastoverlay 
+> widget > overlay > overlay-split-view.drop-target 
+stack.view calendar-view.vertical.week-view {
+color: shade(@borders,0.8);
+} 
+
+window.background.csd > dialog-host toastoverlay 
+> widget > overlay > overlay-split-view.drop-target 
+stack.view calendar-view.vertical.week-view label {
+color: @theme_fg_color;
+} 
+
+window.background.csd > dialog-host toastoverlay 
+> widget > overlay > overlay-split-view.drop-target 
+calendar-view {
+margin: 0 2px 0 2px;
+}
+
+window.background.csd > dialog-host toastoverlay 
+> widget > overlay > overlay-split-view.drop-target 
+revealer.bottom-bar button:first-child {
+margin-left: 5px;
+}
+
+window.background.csd > dialog-host toastoverlay 
+> widget > overlay > overlay-split-view.drop-target 
+revealer.bottom-bar button:last-child {
+margin-right: 5px;
+} 
+
+window.background.csd > dialog-host toastoverlay 
+> widget > overlay > overlay-split-view.drop-target 
+actionbar {
+margin-bottom: 5px; 
+}
+
+window.background.csd > dialog-host toastoverlay 
+> widget > overlay > overlay-split-view.drop-target 
+revealer.bottom-bar inline-view-switcher.flat 
+> toggle-group.flat.icons > toggle.toggle image {
+padding: 0 2px 0 2px;
+}
+
+window.background.csd > dialog-host toastoverlay 
+> widget > overlay > overlay-split-view.drop-target 
+stack.view calendar-view.month-view monthcell overlay {
+border: 1px solid shade(@borders,0.4);
+}
+
+window.background.csd > dialog-host toastoverlay 
+> widget > overlay > overlay-split-view.drop-target 
+stack.view calendar-view.month-view monthpopover {
+border: 1px solid shade(@borders,1.3);
+background-color: @theme_bg_color;
+color: @theme_fg_color;
+}
+
+window.background.csd > dialog-host toastoverlay > widget 
+> overlay > overlay-split-view.drop-target stack.view widget.edge {
+background-color: @theme_bg_color; 
+} /* Hiding the Event (appointment) left-side widget.edge only seems to work in ~/config/gtk-4.0/css.gtk */
+
+window.background.csd > dialog-host toastoverlay > widget 
+> overlay > overlay-split-view.drop-target stack.view 
+calendar-view.vertical.week-view event widget.edge {
+margin: 0; /* Won't budge left for widget:not(.edge) */
+} 
+
+window.background.csd > dialog-host toastoverlay > widget 
+> overlay > overlay-split-view.drop-target stack.view 
+calendar-view.month-view event widget:not(.edge) {
+border-radius: 0;
+padding: 3px 2px 0 2px; 
+background-color: @theme_selected_bg_color;
+color: @theme_selected_fg_color;
+}
+
+window.background.csd > dialog-host toastoverlay > widget 
+> overlay > overlay-split-view.drop-target stack.view 
+calendar-view.vertical.week-view event widget:not(.edge) { 
+border-radius: 0;
+padding: 1px 2px 1px 2px; 
+background-color: @theme_selected_bg_color;
+} 
+
+window.background.csd > dialog-host > dialog.floating floating-sheet 
+> sheet.background toolbarview preferencespage > scrolledwindow 
+> viewport box.vertical > box.vertical .entry { 
+border: 1px solid @borders; 
+padding: 5px;
+margin-top: 10px;
+}
+
+window.background.csd > dialog-host toastoverlay > widget > overlay 
+> overlay-split-view.drop-target toolbarview revealer.top-bar windowhandle 
+> box.vertical > headerbar > windowhandle searchbutton entry.search {
+margin: 6px 0 6px 0;
+}
+
+window.background.csd > dialog-host toastoverlay > widget > overlay 
+> overlay-split-view.drop-target toolbarview revealer.top-bar windowhandle 
+> box.vertical > headerbar > windowhandle searchbutton button:hover:backdrop {
+background-image: url("darkelements/button-normal.png");
+background-size: 100% 100%;
+}
+
+window.background.csd > dialog-host > dialog.floating floating-sheet 
+> sheet.background toolbarview preferencespage preferencesgroup 
+toggle-group toggle.text-button.toggle:first-child {
+margin: 0 100px 0 115px;
+padding: 4px 0 2px 0;
+}
+
+window.background.csd > dialog-host > dialog.floating floating-sheet 
+> sheet.background toolbarview preferencespage preferencesgroup 
+toggle-group toggle.text-button.toggle:last-child {
+margin: 0 90px 0 110px;
+padding: 4px 0 2px 0;
+}
+
+window.background.csd > dialog-host > dialog.floating floating-sheet 
+> sheet.background toolbarview preferencespage preferencesgroup 
+toggle-group toggle.text-button.toggle:hover:not(:backdrop) {
+background-image: url("darkelements/button-hover.png");
+background-size: 100% 100%;
+}
+
+/************
+ * Gnome CC *
+ ************/
+
+window.background.csd > dialog-host > dialog.floating > widget 
+> floating-sheet > sheet > widget navigation-view navigation-view-page clamp,
+dialog.floating > widget > floating-sheet > sheet > widget list {
+margin: 0 5px 0 5px;
+}
+
+window.background.csd > dialog-host > dialog.floating > widget 
+> floating-sheet > sheet > widget > navigation-view navigation-view-page entry {
+margin-top: 8px; 
+}
+
+window.background.csd > dialog-host > dialog.floating > widget 
+> floating-sheet > sheet > widget > navigation-view navigation-view-page switch * {
+padding: 2px; 
+}
+
+banner revealer widget button.suggested-action {
+margin-right: 5px;
+}
+
+window.background.csd > dialog-host > widget > widget 
+> navigation-split-view list.boxed-list row.activatable
+menubutton > button.toggle {
+padding: 1px;
+}
+
+window.background.csd > dialog-host > widget > widget 
+> navigation-split-view navigation-view-page revealer 
+> windowhandle searchbar {
+margin: 5px 5px 0 5px;
+}
+
+window.background.csd > dialog-host > widget > widget 
+> navigation-split-view widget.content-pane row {
+padding-top: 5px;
+padding-bottom: 5px;   
+}
+
+window.background.csd > dialog-host > widget > widget 
+> navigation-split-view widget.content-pane row image {
+margin: -2px 0 -2px 0;
+padding: 4px;
+} 
+
+window.background.csd > dialog-host > widget > widget 
+> navigation-split-view widget.content-pane navigation-view-page 
+navigation-view-page list.boxed-list button.flat.image-button {
+margin-left: 5px;
+margin-right: -2px; 
+}
+
+window.background.csd > dialog-host > widget > widget 
+> navigation-split-view widget.content-pane navigation-view-page 
+preferencespage preferencesgroup button.image-button.toggle, 
+navigation-split-view widget.content-pane navigation-view-page 
+preferencespage preferencesgroup button.flat.image-button {
+margin-left: 5px; 
+}
+
+window.background.csd > dialog-host > widget > widget 
+> navigation-split-view widget.content-pane navigation-view-page 
+preferencespage box.vertical > preferencesgroup > box.vertical 
+> box.header.horizontal > button.flat.image-button { 
+margin-right: 4px;
+}
+
+navigation-view navigation-view-page toolbarview banner
+revealer widget button.suggested-action {
+margin: 5px;
+}
+
+navigation-view-page preferencespage viewport {
+outline: 1px solid @theme_bg_color;
+}
+
+navigation-view-page preferencespage list.navigation-sidebar {
+border-width: 1px;
+}
+
+toolbarview > revealer > windowhandle > box.vertical > headerbar >
+windowhandle > box > widget > box > button.text-button { 
+padding: 4px 6px 4px 6px;
+margin: 2px;
+}
+
+toolbarview > revealer > windowhandle > box.vertical > headerbar >
+windowhandle > box > widget > box > button.text-button:first-child {
+margin-left: -4px;
+}
+
+toolbarview revealer.top-bar windowhandle headerbar 
+> windowhandle  viewswitcher.wide stack { 
+background: transparent; 
+}
+
+window.background.csd > dialog-host > widget > widget > navigation-split-view 
+viewport clamp preferencesgroup list.boxed-list { 
+border: 1px solid @borders; 
+padding: 5px; 
+margin: 5px;
+} 
+
+window.background.csd > dialog-host > widget > widget > navigation-split-view
+.content-pane > navigation-view-page stack > scrolledwindow > viewport 
+> clamp > list.boxed-list-separate.medium > row > box.vertical {
+border: 1px solid @borders;
+padding: 10px;
+}
+
+window.background.csd > dialog-host > widget > widget > navigation-split-view 
+widget.content-pane navigation-view-page preferencespage > scrolledwindow 
+> viewport > clamp > box.medium.vertical preferencesgroup {
+margin-bottom: 5px;
+} 
+
+window.background.csd > dialog-host > widget > widget > navigation-split-view 
+widget.content-pane navigation-view-page preferencespage > scrolledwindow 
+> viewport > clamp > box.medium.vertical preferencesgroup box.vertical 
+box.vertical avatar {
+background-color: shade(@theme_selected_bg_color,0.3);
+border: 1px solid shade(@borders,1.3);
+padding: 5px;
+} 
+
+window.background.csd > dialog-host > widget > widget > navigation-split-view 
+widget.content-pane navigation-view-page preferencespage > scrolledwindow 
+> viewport > clamp > box.medium.vertical > preferencesgroup 
+> box.vertical row avatar {
+margin: 1px 4px 1px 0;
+}
+
+window.background.csd > dialog-host > widget > widget > navigation-split-view 
+widget.content-pane navigation-view-page preferencespage > scrolledwindow 
+> viewport > clamp > box.medium.vertical > preferencesgroup 
+> box.vertical row avatar label {
+margin-left: 2px;  
+}
+
+/*** Section below only seems to work when added to ~/.config/gtk-4.0/gtk.css  
+     (Color hex values obtained via button row screen grab.) ***/
+
+window.background.csd > dialog-host > widget > widget > navigation-split-view 
+.content-pane > navigation-view-page toolbarview > toastoverlay 
+> preferencespage > scrolledwindow > viewport > clamp > box.medium.vertical 
+> preferencesgroup list.boxed-list > row > box.horizontal > button.accent-button.blue {
+background-color: #2787f8;
+}
+
+window.background.csd > dialog-host > widget > widget > navigation-split-view 
+.content-pane > navigation-view-page toolbarview > toastoverlay 
+> preferencespage > scrolledwindow > viewport > clamp > box.medium.vertical 
+> preferencesgroup list.boxed-list > row > box.horizontal > button.accent-button.teal {
+background-color: #248fa1;
+}
+
+window.background.csd > dialog-host > widget > widget > navigation-split-view 
+.content-pane > navigation-view-page toolbarview > toastoverlay 
+> preferencespage > scrolledwindow > viewport > clamp > box.medium.vertical 
+> preferencesgroup list.boxed-list > row > box.horizontal > button.green {
+background-color: #41914a;
+}
+
+window.background.csd > dialog-host > widget > widget > navigation-split-view 
+.content-pane > navigation-view-page toolbarview > toastoverlay 
+> preferencespage > scrolledwindow > viewport > clamp > box.medium.vertical 
+> preferencesgroup list.boxed-list > row > box.horizontal > button.toggle.yellow {
+background-color: #c8860c;
+} 
+
+window.background.csd > dialog-host > widget > widget > navigation-split-view 
+.content-pane > navigation-view-page toolbarview > toastoverlay 
+> preferencespage > scrolledwindow > viewport > clamp > box.medium.vertical 
+> preferencesgroup list.boxed-list > row > box.horizontal > button.orange {
+background-color: #f35800;
+}
+
+window.background.csd > dialog-host > widget > widget > navigation-split-view 
+.content-pane > navigation-view-page toolbarview > toastoverlay 
+> preferencespage > scrolledwindow > viewport > clamp > box.medium.vertical 
+> preferencesgroup list.boxed-list > row > box.horizontal > button.accent-button.red {
+background-color: #eb233d;
+}
+
+window.background.csd > dialog-host > widget > widget > navigation-split-view 
+.content-pane > navigation-view-page toolbarview > toastoverlay 
+> preferencespage > scrolledwindow > viewport > clamp > box.medium.vertical 
+> preferencesgroup list.boxed-list > row > box.horizontal > button.accent-button.pink {
+background-color: #d36296;
+}
+
+window.background.csd > dialog-host > widget > widget > navigation-split-view 
+.content-pane > navigation-view-page toolbarview > toastoverlay 
+> preferencespage > scrolledwindow > viewport > clamp > box.medium.vertical 
+> preferencesgroup list.boxed-list > row > box.horizontal > button.accent-button.purple {
+background-color: #9040b3;
+}
+
+window.background.csd > dialog-host > widget > widget > navigation-split-view 
+.content-pane > navigation-view-page toolbarview > toastoverlay 
+> preferencespage > scrolledwindow > viewport > clamp > box.medium.vertical 
+> preferencesgroup list.boxed-list > row > box.horizontal > button.accent-button.slate {
+background-color: #6e829a;
+}
+
+window.background.csd > dialog-host > widget > widget > navigation-split-view 
+.content-pane > navigation-view-page toolbarview > toastoverlay > preferencespage 
+> scrolledwindow > viewport > clamp > box.medium.vertical 
+> preferencesgroup list.boxed-list > row > box.horizontal > button {
+opacity: 0.6;
+border: 3px solid transparent;
+}
+
+window.background.csd > dialog-host > widget > widget > navigation-split-view 
+.content-pane > navigation-view-page toolbarview > toastoverlay > preferencespage 
+> scrolledwindow > viewport > clamp > box.medium.vertical 
+> preferencesgroup list.boxed-list > row > box.horizontal > button:checked {
+opacity: 1;
+border: 3px solid @borders;
+} 
+
+/*************
+ * Gnome Log *
+ *************/
+
+window.background.csd > dialog-host > widget > widget > box.vertical 
+> widget > headerbar > windowhandle {
+margin-top: 9px;
+margin-bottom: 9px;
+}
+
+window.background.csd > dialog-host > widget > widget > box.vertical 
+> widget > headerbar > windowhandle box > widget  menubutton.flat {
+margin-top: 3px;
+margin-bottom: 3px; 
+padding: 0;
+}
+
+window.background.csd > dialog-host > widget > widget > box.vertical 
+> box.horizontal > flap > box.vertical { 
+margin-top: -3px; 
+}
+
+window.background.csd > dialog-host > widget > widget 
+> box.vertical > box.horizontal > flap > box.vertical > searchbar entry,
+window.background.csd > dialog-host > widget > widget > box.vertical 
+> box.horizontal > flap > box.vertical > searchbar  button.image-button.toggle { 
+margin: 6px 0 4px 0;
+}
+
+window.background.csd > dialog-host > widget > widget  
+box.vertical  box.horizontal > flap.unfolded > box.vertical {
+margin-top: 0; 
+} 
+
+window.background.csd > dialog-host > widget widget 
+box.vertical box.horizontal > flap.unfolded list.navigation-sidebar {
+border: 1px solid @borders;
+margin: 5px 0 5px 5px;
+padding: 2px;
+}
+
+/******************
+ * Gnome Mahjongg *
+ ******************/
+ 
+dialog floating-sheet sheet navigation-view navigation-view-page 
+toolbarview toolbarview preferencespage scrolledwindow viewport 
+label {
+margin: 0 0 0 5px;
+}
+
+dialog-host widget floating-sheet > sheet.background 
+box.vertical box.toolbar button {
+margin: 0 5px 4px 0;
+}
+
+dialog-host widget floating-sheet > sheet.background {
+border: 1px solid @borders;
+border-top-color: shade(@borders,0.85);
+}
+
+window.background > dialog-host > widget > widget 
+> toolbarview > stack.game.tile-filter > widget {
+background-color: shade(@theme_bg_color,2);
+} 
+
+window.background.csd > dialog-host sheet.background > widget 
+> toolbarview > stack > scrolledwindow > columnview.view 
+> listview.view > row entry {
+border: none; 
+background: none;  
+font-weight: 600; 
+padding-left: 0;
+}
+
+/************************
+ * Gnome System Monitor *
+ ************************/
+ 
+#gnome-system-monitor toolbarview > revealer > windowhandle > box > headerbar 
+> windowhandle viewswitcher.wide > button.flat.horizontal.toggle * {
+background: transparent;
+}
+
+#gnome-system-monitor toolbarview windowhandle 
+searchbar > revealer > box > entry.search { 
+margin: 5px 0 0 0;
+}
+
+/***********************
+ * GTK4 Widget Factory *
+ ***********************/
+ 
+window.background.csd.dialog headerbar.titlebar > windowhandle 
+> box > box.horizontal button:first-child {
+margin-left: -6px;
+}
+
+window.background.csd > box.vertical 
+> stack box.vertical > calendar.view {
+margin: 5px;
+}
+
+/***************
+ * Nautilus FM *
+ ***************/
+
+.nautilus-window   toolbarview.undershoot-top > revealer.top-bar 
+> windowhandle > box.vertical > headerbar windowhandle { 
+padding-top: 8px;
+padding-bottom: 8px; 
+}
+
+.nautilus-window placessidebar { 
+margin: 2px -5px 3px 2px; 
+} 
+
+.nautilus-window box.end.horizontal > .end {  
+margin: 8px 0 8px 0;
+}
+
+.nautilus-window #NautilusPathBar button.toggle { 
+margin-top: 8px;
+margin-bottom: 8px;
+}
+
+.nautilus-window widget.content-pane {
+margin-bottom: -28px;
+}
+
+.nautilus-window widget.content-pane scrolledwindow {
+margin: 8px 8px 4px 8px;
+}
+
+.nautilus-window widget.content-pane scrolledwindow scrollbar.vertical {
+margin-top: -1px;
+margin-bottom: -1px;
+}
+
+.nautilus-window dialog widget floating-sheet headerbar box {
+margin-top: -8px;
+margin-bottom: -8px; 
+}
+
+.nautilus-window dialog widget floating-sheet sheet scrollbar.vertical {
+margin-top: -1px; 
+margin-bottom: -1px; 
+}
+
+.nautilus-window actionbar {
+border: none; 
+background: none;
+}
+
+.nautilus-window dialog-host popover.background *{
+margin: 0; 
+}
+
+.nautilus-window sheet button.text-button {
+margin: 12px;
+}
+
+window.background.csd dialog-host navigation-view navigation-view-page 
+preferencespage scrolledwindow viewport list.boxed-list row.activatable:hover row {
+background-color: transparent;
+}
+
+.nautilus-window.view dialog-host floating-sheet sheet preferencespage {
+margin-bottom: -32px;
+}
+
+.nautilus-window.view dialog-host floating-sheet sheet preferencespage 
+scrolledwindow viewport box.labels.vertical {
+padding: 10px 4px 10px 4px;
+}
+
+.nautilus-window tabbar {
+margin: -2px -6px -8px -24px;
+} /* Complains of <0 limits. Meh..What can one do? */
+
+.nautilus-window tabbox {
+outline: 1px solid @theme_bg_color;
+}
+
+.nautilus-window tab {
+background-image: url("darkelements/tab-top.png");
+background-size: 100% 100%;
+padding-top: 2px;
+border: 0px;
+}
+
+.nautilus-window tab:selected {
+background-image: url("darkelements/tab-top-active.png");
+background-size: 100% 100%;
+padding-top: 2px;
+border: 1px solid @borders;
+}
+
+/***************
+ * Pavucontrol *
+ ***************/
+ 
+window.background.pavucontrol-window > box.vertical {
+border: none;
+}
+
+window.background.pavucontrol-window treeview.view.progressbar,
+window.background.pavucontrol-window progressbar.horizontal progress {
+background-image: none;
+background-color: @levelbar_color; 
+}
+
+/***************
+ * Simple Scan *
+ ***************/
+
+window.background.csd.preferences navigation-view-page 
+windowhandle > box.vertical > viewswitcherbar > actionbar {
+background: none;
+}
+
+/************
+ * Synaptic *
+ ************/
+
+window.background > box.vertical {
+border: 1px solid @borders;
+}
